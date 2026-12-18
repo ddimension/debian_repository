@@ -1,0 +1,88 @@
+name: check-upstream
+
+# Daily: for every package with a debian/watch, look for a newer upstream
+# release. If there is one, rebase the patches onto it and open a pull request
+#   - patches apply (refreshed where needed): ready PR, build started on it
+#   - a patch does not apply: draft PR with the rejects, to be ported by hand
+# Merging the PR builds on main and publishes. An open branch
+# update/<package>-<version> means that release is already being handled.
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: echo "matrix=$(.github/ci/plan.sh watch)" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: ${{ matrix.package }} (${{ matrix.dist }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - name: Build environment
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: .github/ci/Dockerfile
+          build-args: |
+            PKG=${{ matrix.package }}
+            DIST=${{ matrix.dist }}
+          tags: build-${{ matrix.package }}:${{ matrix.dist }}
+          load: true
+          cache-from: type=gha,scope=${{ matrix.package }}-${{ matrix.dist }}
+      - name: Look for a new upstream release, rebase patches
+        run: |
+          docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp \
+            -v "$PWD:/repo" -w /repo "build-${{ matrix.package }}:${{ matrix.dist }}" \
+            .github/ci/check-upstream.sh "${{ matrix.package }}" "${{ matrix.dist }}" /repo/.result
+          cat .result/result.env
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PKG: ${{ matrix.package }}
+        run: |
+          . .result/result.env
+          [ "$STATUS" = current ] && { echo "up to date"; exit 0; }
+          branch="update/$PKG-$UPSTREAM"
+          if git ls-remote --exit-code origin "refs/heads/$branch" >/dev/null; then
+            echo "$branch exists already, nothing to do"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add "$PKG"
+          if [ "$STATUS" = conflict ]; then
+            git commit -m "$PKG: new upstream release $UPSTREAM (patch $PATCH needs porting)"
+          else
+            git commit -m "$PKG: new upstream release $UPSTREAM"
+          fi
+          git push origin "$branch"
+          gh label create upstream-update --color 0e8a16 --force >/dev/null
+          gh label create patch-conflict --color d93f0b --force >/dev/null
+          if [ "$STATUS" = conflict ]; then
+            gh pr create --draft --head "$branch" --label upstream-update --label patch-conflict \
+              --title "$PKG $UPSTREAM: patch $PATCH needs porting" --body-file .result/report.md
+          else
+            gh pr create --head "$branch" --label upstream-update \
+              --title "$PKG $UPSTREAM" --body-file .result/report.md
+            # a push made with GITHUB_TOKEN starts no workflow, a dispatch does
+            gh workflow run build.yml --ref "$branch" -f packages="$PKG" -f publish=false
+          fi
