@@ -10,10 +10,11 @@ on:
         description: "Only this owner/repo from .github/ci/imports (empty: all)"
         required: false
         default: ""
+  # every source repository triggers this itself after a release (its secret
+  # holds a token with Contents: write here); no schedule, so a repository
+  # without that token is published only by hand
   repository_dispatch:
     types: [release-import]
-  schedule:
-    - cron: "41 */6 * * *"
 
 permissions:
   contents: read

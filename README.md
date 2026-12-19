@@ -51,7 +51,7 @@ sudo apt update
 
 | Workflow | When | Does |
 |---|---|---|
-| [`import.yml`](.github/workflows/import.yml) | every 6 h, `repository_dispatch` `release-import`, by hand | publishes the `.deb`s of the latest release of each repository in `.github/ci/imports` |
+| [`import.yml`](.github/workflows/import.yml) | `repository_dispatch` `release-import` (sent by the source repository after a release), by hand | publishes the `.deb`s of the latest release of each repository in `.github/ci/imports` |
 
 **Imported packages.** Some packages are built elsewhere and attached to a
 GitHub Release there. [`import-release.sh`](.github/ci/import-release.sh)
@@ -94,9 +94,11 @@ Asterisk is about 45 MB per version including debug symbols.
    `SHA256SUMS`), or, for a Debian source package, a `bundle` as
    ddimension/asterisk-debian does (copy its `.github/`).
 2. A line `<owner/repo> <dist> <package> [options]` in `.github/ci/imports`.
-3. Optional, to publish at once instead of within 6 hours: a fine-grained
-   token with *Contents: write* on this repository as a secret there, used for
-   a `repository_dispatch` of type `release-import`.
+3. Required: a fine-grained token with *Contents: write* on this repository
+   only, as a secret in the source repository (`DEBIAN_REPOSITORY_TOKEN` in
+   the asterisk-debian template), which sends a `repository_dispatch` of type
+   `release-import` after each release. There is no scheduled import: without
+   the token a release is published only when `import.yml` is run by hand.
 
 ## Secrets and setup
 
