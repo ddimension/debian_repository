@@ -12,6 +12,7 @@ attached to a GitHub Release there; `import.yml` publishes it here, signed.
 | `asterisk` | Asterisk 22 LTS, Debian packaging plus our codec and dialplan patches (alaw16, GSM-EFR, EVS pass-through, `Dial` option `V()`) | trixie | imported release (bundle: binary + source packages) | [ddimension/asterisk-debian](https://github.com/ddimension/asterisk-debian) |
 | `tvheadend` | tvheadend 4.3 with WebRTC (WHEP/WHIP), static ffmpeg (GPL v3), built in ddimension/tvheadend branch `whep` | trixie | imported release | [ddimension/tvheadend](https://github.com/ddimension/tvheadend) |
 | `sesa`, `sesa-gui` | sesa: approval-based access for AI agents to Vaultwarden items (daemon + CLI with polkit policy and systemd user unit; desktop GUI) | trixie | imported release (pre-releases included) | [ddimension/sesa](https://github.com/ddimension/sesa) |
+| `rsim-card` | the card-reader helper of wwand-rsim (PC/SC, Phoenix/Smartmouse, WB Smartmouse USB, AT, Bluetooth SAP, osmo-remsim) with its JSON line protocol: a SIM source for an IMS UE without a modem | trixie | imported release (bundle: binary + source packages) | [ddimension/wwand-rsim](https://github.com/ddimension/wwand-rsim) |
 
 All packages are imported from GitHub Releases of their own repositories;
 the list is [`.github/ci/imports`](.github/ci/imports).

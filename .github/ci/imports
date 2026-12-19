@@ -4,3 +4,4 @@
 ddimension/tvheadend    trixie  tvheadend
 ddimension/sesa         trixie  sesa       prerelease
 ddimension/asterisk-debian  trixie  asterisk   bundle
+ddimension/wwand-rsim  trixie  rsim-card  bundle
