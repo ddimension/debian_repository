@@ -7,3 +7,4 @@ ddimension/asterisk-debian  trixie  asterisk   bundle
 ddimension/wwand-rsim  trixie  rsim-card  bundle
 ddimension/intel-amt   trixie  amtctl
 ddimension/asterisk-ims  trixie  asterisk-ims  bundle
+ddimension/snapcast    trixie  snapcast   bundle
