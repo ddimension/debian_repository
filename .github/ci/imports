@@ -1,4 +1,5 @@
 # Binary packages imported from GitHub Releases (import-release.sh):
 # the *.deb assets of the latest release of <owner/repo> go to <dist>.
-# owner/repo            dist    package
+# owner/repo            dist    package    options (prerelease: include pre-releases)
 ddimension/tvheadend    trixie  tvheadend
+ddimension/sesa         trixie  sesa       prerelease

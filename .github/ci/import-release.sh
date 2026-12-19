@@ -8,6 +8,10 @@
 # are downloaded into <artifacts-dir>/<package>__<dist>/, unless the pool on
 # gh-pages already holds exactly those files (same name and size, read from
 # the Packages indexes of gh-pages without fetching the pool).
+# Options (4th column, comma separated):
+#   prerelease  "latest" includes pre-releases (newest non-draft release)
+# A release that has a SHA256SUMS asset must list every .deb with a matching
+# checksum, otherwise the import fails.
 # Prints and, under GitHub Actions, outputs publish=true|false.
 #
 # Env: GH_TOKEN                     for gh (reading public releases)
@@ -35,10 +39,14 @@ if git clone -q --depth 1 --filter=blob:none --no-checkout --branch "$BRANCH" \
 fi
 
 publish=false
-while read -r repo dist pkg _ <&3; do
+while read -r repo dist pkg opts _ <&3; do
 	case $repo in ''|\#*) continue ;; esac
 	[ -z "$ONLY" ] || [ "$repo" = "$ONLY" ] || continue
-	tag=$(gh release view -R "$repo" --json tagName -q .tagName)
+	case ",${opts:-}," in
+	*,prerelease,*) tag=$(gh release list -R "$repo" --exclude-drafts --limit 1 --json tagName -q '.[0].tagName') ;;
+	*) tag=$(gh release view -R "$repo" --json tagName -q .tagName) ;;
+	esac
+	[ -n "$tag" ] || { echo "$repo: no release found" >&2; exit 1; }
 	gh release view -R "$repo" "$tag" --json assets \
 		-q '.assets[] | select(.name | endswith(".deb")) | "\(.name) \(.size)"' \
 		| sort > "$WORK/want"
@@ -51,6 +59,15 @@ while read -r repo dist pkg _ <&3; do
 	dir="$OUT/${pkg}__$dist"
 	rm -rf "$dir"; mkdir -p "$dir"
 	gh release download "$tag" -R "$repo" -p '*.deb' -D "$dir"
+	if gh release view -R "$repo" "$tag" --json assets -q '.assets[].name' | grep -qx SHA256SUMS; then
+		gh release download "$tag" -R "$repo" -p SHA256SUMS -O "$WORK/SHA256SUMS" --clobber
+		for f in "$dir"/*.deb; do
+			sum=$(awk -v n="${f##*/}" '{ sub(/^\.\//, "", $2) } $2 == n { print $1; exit }' "$WORK/SHA256SUMS")
+			[ -n "$sum" ] || { echo "${f##*/} is not listed in SHA256SUMS of $repo $tag" >&2; exit 1; }
+			[ "$(sha256sum "$f" | cut -d' ' -f1)" = "$sum" ] || { echo "${f##*/}: checksum mismatch" >&2; exit 1; }
+		done
+		echo "$repo $tag: checksums verified (SHA256SUMS)"
+	fi
 	echo "$repo $tag -> ${dir#"$OUT"/}:"; ls -l "$dir"
 	publish=true
 done 3< "$LIST"

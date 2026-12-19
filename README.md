@@ -13,6 +13,7 @@ our patches in `debian/patches/`. The upstream sources are not in this repo;
 |---|---|---|---|---|
 | `asterisk` | Asterisk 22 LTS, Debian packaging plus our codec and dialplan patches (alaw16, GSM-EFR, EVS pass-through, `Dial` option `V()`) | trixie | [asterisk.org](https://downloads.asterisk.org/pub/telephony/asterisk/releases/) 22.x | [asterisk/README.md](asterisk/README.md) |
 | `tvheadend` | tvheadend 4.3 with WebRTC (WHEP/WHIP), static ffmpeg (GPL v3), built in ddimension/tvheadend branch `whep` | trixie | imported release | [ddimension/tvheadend](https://github.com/ddimension/tvheadend) |
+| `sesa`, `sesa-gui` | sesa: approval-based access for AI agents to Vaultwarden items (daemon + CLI with polkit policy and systemd user unit; desktop GUI) | trixie | imported release (pre-releases included) | [ddimension/sesa](https://github.com/ddimension/sesa) |
 
 The list CI works from is [`.github/ci/packages`](.github/ci/packages)
 (`<package> <dist>` per line); imported packages are in
@@ -62,8 +63,9 @@ downloads the `*.deb` assets of the latest release into
 `artifacts/<package>__<dist>/` unless the pool already has exactly those
 files (name and size), and `publish-pages.sh` publishes them like a build
 (binary only, no `Sources` entry). Their version is the one the other
-repository built. A line `<owner/repo> <dist> <package>` in
-`.github/ci/imports` adds one; the source repository can trigger an import
+repository built. A line `<owner/repo> <dist> <package> [options]` in
+`.github/ci/imports` adds one (option `prerelease`: the newest release
+including pre-releases; a release with a `SHA256SUMS` asset must match it); the source repository can trigger an import
 with a `repository_dispatch` of type `release-import` (optional
 `client_payload.repo`), which needs a token with access to this repository.
 
