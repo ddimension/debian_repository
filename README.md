@@ -14,6 +14,7 @@ attached to a GitHub Release there; `import.yml` publishes it here, signed.
 | `sesa`, `sesa-gui` | sesa: approval-based access for AI agents to Vaultwarden items (daemon + CLI with polkit policy and systemd user unit; desktop GUI) | trixie | imported release (pre-releases included) | [ddimension/sesa](https://github.com/ddimension/sesa) |
 | `rsim-card` | the card-reader helper of wwand-rsim (PC/SC, Phoenix/Smartmouse, WB Smartmouse USB, AT, Bluetooth SAP, osmo-remsim) with its JSON line protocol: a SIM source for an IMS UE without a modem | trixie | imported release (bundle: binary + source packages) | [ddimension/wwand-rsim](https://github.com/ddimension/wwand-rsim) |
 | `amtctl` | ipmitool-style client for Intel AMT (local via /dev/mei0 or over the network: power/boot, SOL, IDE-R/USB-R, KVM proxy); static Go binary, amd64/arm64/i386 | trixie | imported release | [ddimension/intel-amt](https://github.com/ddimension/intel-amt) |
+| `ims-netd`, `strongswan-ims-plugins` | asterisk-ims: IMS over VoWiFi with a SIM of a wwand router (ims-netd: SIM access over wwand.simauth, ePDG tunnel via charon/vici, a netns per line, IMS sec-agree; charon plugins ext-aka, epdg-idr, ims-pcscf built against Debian's strongSwan) | trixie | imported release (bundle: binary + source packages) | [ddimension/asterisk-ims](https://github.com/ddimension/asterisk-ims) |
 
 All packages are imported from GitHub Releases of their own repositories;
 the list is [`.github/ci/imports`](.github/ci/imports).
