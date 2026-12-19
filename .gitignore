@@ -1,5 +1,2 @@
-/out/
 /artifacts/
-/.result/
-*.orig.tar.*
-/*-temporary.*.git/
+/collect.log

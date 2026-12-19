@@ -10,6 +10,10 @@
 # the Packages indexes of gh-pages without fetching the pool).
 # Options (4th column, comma separated):
 #   prerelease  "latest" includes pre-releases (newest non-draft release)
+#   bundle      the release carries one asset <package>__<dist>.tar with the
+#               directory <package>__<dist>/ holding .deb, .dsc and tarballs
+#               (source package included, e.g. ddimension/asterisk-debian);
+#               it is downloaded and compared after unpacking
 # A release that has a SHA256SUMS asset must list every .deb with a matching
 # checksum, otherwise the import fails.
 # Prints and, under GitHub Actions, outputs publish=true|false.
@@ -47,9 +51,21 @@ while read -r repo dist pkg opts _ <&3; do
 	*) tag=$(gh release view -R "$repo" --json tagName -q .tagName) ;;
 	esac
 	[ -n "$tag" ] || { echo "$repo: no release found" >&2; exit 1; }
-	gh release view -R "$repo" "$tag" --json assets \
-		-q '.assets[] | select(.name | endswith(".deb")) | "\(.name) \(.size)"' \
-		| sort > "$WORK/want"
+	case ",${opts:-}," in
+	*,bundle,*)
+		rm -rf "$WORK/bundle"; mkdir -p "$WORK/bundle"
+		gh release download "$tag" -R "$repo" -p "${pkg}__$dist.tar" -D "$WORK/bundle"
+		[ -f "$WORK/bundle/${pkg}__$dist.tar" ] || { echo "$repo $tag: no ${pkg}__$dist.tar asset" >&2; exit 1; }
+		tar -xf "$WORK/bundle/${pkg}__$dist.tar" -C "$WORK/bundle"
+		[ -d "$WORK/bundle/${pkg}__$dist" ] || { echo "$repo $tag: ${pkg}__$dist.tar has no ${pkg}__$dist/" >&2; exit 1; }
+		find "$WORK/bundle/${pkg}__$dist" -maxdepth 1 -name '*.deb' -printf '%f %s\n' | sort > "$WORK/want"
+		;;
+	*)
+		gh release view -R "$repo" "$tag" --json assets \
+			-q '.assets[] | select(.name | endswith(".deb")) | "\(.name) \(.size)"' \
+			| sort > "$WORK/want"
+		;;
+	esac
 	if [ ! -s "$WORK/want" ]; then
 		echo "$repo $tag: no .deb assets, skipped"; continue
 	fi
@@ -58,7 +74,10 @@ while read -r repo dist pkg opts _ <&3; do
 	fi
 	dir="$OUT/${pkg}__$dist"
 	rm -rf "$dir"; mkdir -p "$dir"
-	gh release download "$tag" -R "$repo" -p '*.deb' -D "$dir"
+	case ",${opts:-}," in
+	*,bundle,*) mv "$WORK/bundle/${pkg}__$dist"/* "$dir/" ;;
+	*) gh release download "$tag" -R "$repo" -p '*.deb' -D "$dir" ;;
+	esac
 	if gh release view -R "$repo" "$tag" --json assets -q '.assets[].name' | grep -qx SHA256SUMS; then
 		gh release download "$tag" -R "$repo" -p SHA256SUMS -O "$WORK/SHA256SUMS" --clobber
 		for f in "$dir"/*.deb; do

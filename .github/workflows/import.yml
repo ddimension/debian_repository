@@ -25,7 +25,7 @@ jobs:
     permissions:
       contents: write
     # no concurrency group: publish-pages.sh pushes with --force-with-lease and
-    # retries, like build.yml's publish job
+    # retries
     steps:
       - uses: actions/checkout@v7
       - id: fetch

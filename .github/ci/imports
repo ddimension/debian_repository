@@ -3,3 +3,4 @@
 # owner/repo            dist    package    options (prerelease: include pre-releases)
 ddimension/tvheadend    trixie  tvheadend
 ddimension/sesa         trixie  sesa       prerelease
+ddimension/asterisk-debian  trixie  asterisk   bundle
