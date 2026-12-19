@@ -12,9 +12,11 @@ our patches in `debian/patches/`. The upstream sources are not in this repo;
 | Package | What | Dist | Upstream | Details |
 |---|---|---|---|---|
 | `asterisk` | Asterisk 22 LTS, Debian packaging plus our codec and dialplan patches (alaw16, GSM-EFR, EVS pass-through, `Dial` option `V()`) | trixie | [asterisk.org](https://downloads.asterisk.org/pub/telephony/asterisk/releases/) 22.x | [asterisk/README.md](asterisk/README.md) |
+| `tvheadend` | tvheadend 4.3 with WebRTC (WHEP/WHIP), static ffmpeg (GPL v3), built in ddimension/tvheadend branch `whep` | trixie | imported release | [ddimension/tvheadend](https://github.com/ddimension/tvheadend) |
 
 The list CI works from is [`.github/ci/packages`](.github/ci/packages)
-(`<package> <dist>` per line).
+(`<package> <dist>` per line); imported packages are in
+[`.github/ci/imports`](.github/ci/imports).
 
 ## Use the repository
 
@@ -43,12 +45,27 @@ sudo apt update
   Pin-Priority: 900
   ```
 
+- Exception: imported packages keep their own version (tvheadend:
+  `4.3-<build>~g<commit>~trixie`).
+
 ## How it works
 
 | Workflow | When | Does |
 |---|---|---|
 | [`build.yml`](.github/workflows/build.yml) | push to `main`, pull request, by hand | builds the packages whose directory changed (all of them when `.github/` changed), in a `debian:<dist>` container; on `main` publishes to `gh-pages` |
 | [`check-upstream.yml`](.github/workflows/check-upstream.yml) | daily 04:23 UTC, by hand | for every package with a `debian/watch`: is there a newer upstream release? If so, it rebases the patches and opens a pull request |
+| [`import.yml`](.github/workflows/import.yml) | every 6 h, `repository_dispatch` `release-import`, by hand | publishes the `.deb`s of the latest release of each repository in `.github/ci/imports` |
+
+**Imported packages.** Some packages are built elsewhere and attached to a
+GitHub Release there. [`import-release.sh`](.github/ci/import-release.sh)
+downloads the `*.deb` assets of the latest release into
+`artifacts/<package>__<dist>/` unless the pool already has exactly those
+files (name and size), and `publish-pages.sh` publishes them like a build
+(binary only, no `Sources` entry). Their version is the one the other
+repository built. A line `<owner/repo> <dist> <package>` in
+`.github/ci/imports` adds one; the source repository can trigger an import
+with a `repository_dispatch` of type `release-import` (optional
+`client_payload.repo`), which needs a token with access to this repository.
 
 **Upstream update ("rebase").** `.github/ci/check-upstream.sh` downloads the
 new release (with its components, repacked as `debian/copyright` says), adds

@@ -10,6 +10,9 @@ One top-level directory per source package (`<pkg>/debian/`), CI in
 - **Versions:** `<epoch>:<upstream>-0~avN`. A new upstream starts at `-0~av1`,
   a packaging-only change bumps `N` (`dch -v`). Distribution = the target dist
   from `.github/ci/packages`, never `unstable`.
+- **Imports** (`.github/ci/imports`): binary packages from GitHub Releases of
+  other repos, published by `import.yml`. They keep their own version (the
+  exception to `-0~avN`); never rebuild or repackage them here.
 - **Patches** live in `<pkg>/debian/patches/` with a DEP-3 header
   (Description, Author, Origin, Last-Update). Ours are numbered `99xx`.
   Every patch must apply with **fuzz 0** — CI refuses otherwise. Refresh with

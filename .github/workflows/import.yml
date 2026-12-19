@@ -1,0 +1,44 @@
+name: import
+
+# Publishes the .debs of the latest GitHub Release of each repository in
+# .github/ci/imports (packages built elsewhere) to the APT repository on
+# gh-pages. Does nothing when the pool already holds exactly those files.
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Only this owner/repo from .github/ci/imports (empty: all)"
+        required: false
+        default: ""
+  repository_dispatch:
+    types: [release-import]
+  schedule:
+    - cron: "41 */6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main' || github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    # no concurrency group: publish-pages.sh pushes with --force-with-lease and
+    # retries, like build.yml's publish job
+    steps:
+      - uses: actions/checkout@v7
+      - id: fetch
+        name: Fetch release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ONLY: ${{ inputs.repo || github.event.client_payload.repo }}
+        run: .github/ci/import-release.sh artifacts "$ONLY"
+      - name: Publish APT repository
+        if: steps.fetch.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          sudo apt-get install -y --no-install-recommends apt-utils >/dev/null
+          .github/ci/publish-pages.sh artifacts

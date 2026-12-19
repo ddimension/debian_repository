@@ -1,0 +1,4 @@
+# Binary packages imported from GitHub Releases (import-release.sh):
+# the *.deb assets of the latest release of <owner/repo> go to <dist>.
+# owner/repo            dist    package
+ddimension/tvheadend    trixie  tvheadend

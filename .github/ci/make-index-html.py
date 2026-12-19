@@ -5,23 +5,41 @@
 """
 import html, os, sys
 
-site, url = sys.argv[1], sys.argv[2].rstrip("/")
-rows = []
-for dist in sorted(os.listdir(os.path.join(site, "dists"))):
-    src = os.path.join(site, "dists", dist, "main", "source", "Sources")
-    if not os.path.exists(src):
-        continue
+def stanzas(path):
     cur = {}
-    for line in open(src, encoding="utf-8"):
+    for line in open(path, encoding="utf-8"):
         if not line.strip():
             if cur:
-                rows.append((dist, cur.get("Package"), cur.get("Version"), cur.get("Binary", "")))
+                yield cur
             cur = {}
-        elif ":" in line and not line.startswith(" "):
+        elif ":" in line and not line.startswith((" ", "\t")):
             k, v = line.split(":", 1)
             cur[k] = v.strip()
     if cur:
-        rows.append((dist, cur.get("Package"), cur.get("Version"), cur.get("Binary", "")))
+        yield cur
+
+site, url = sys.argv[1], sys.argv[2].rstrip("/")
+rows = []
+for dist in sorted(os.listdir(os.path.join(site, "dists"))):
+    main = os.path.join(site, "dists", dist, "main")
+    src = os.path.join(main, "source", "Sources")
+    have = set()
+    if os.path.exists(src):
+        for s in stanzas(src):
+            have.add(s.get("Package"))
+            rows.append((dist, s.get("Package"), s.get("Version"), s.get("Binary", "")))
+    # binary-only imports (no .dsc): group the Packages entries by source
+    binonly = {}
+    for d in sorted(os.listdir(main)) if os.path.isdir(main) else []:
+        pk = os.path.join(main, d, "Packages")
+        if not d.startswith("binary-") or not os.path.exists(pk):
+            continue
+        for s in stanzas(pk):
+            name = s.get("Source", s.get("Package", "")).split(" ")[0]
+            if name not in have:
+                binonly.setdefault((name, s.get("Version")), set()).add(s.get("Package"))
+    for (name, ver), bins in binonly.items():
+        rows.append((dist, name, ver, ", ".join(sorted(bins))))
 dists = sorted({r[0] for r in rows}) or ["trixie"]
 
 e = html.escape
