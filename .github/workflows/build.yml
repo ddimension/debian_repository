@@ -88,7 +88,8 @@ jobs:
       - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.package }}__${{ matrix.dist }}
-          path: out/${{ matrix.package }}__${{ matrix.dist }}/
+          # the root is out/, so the artifact carries its <package>__<dist>/ directory
+          path: out/
           retention-days: 14
 
   publish:
@@ -106,8 +107,9 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           path: artifacts
-          # only package builds (<package>__<dist>), one directory each
+          # only package builds; each brings its own <package>__<dist>/ directory
           pattern: "*__*"
+          merge-multiple: true
       - name: Publish APT repository
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -34,6 +34,7 @@ REMOTE=${PAGES_REMOTE:-https://x-access-token:${GH_TOKEN:-}@github.com/$REPO.git
 SITE_URL=${PAGES_SITE_URL:-https://${REPO%%/*}.github.io/${REPO#*/}}
 : "${APT_SIGNING_KEY:?APT_SIGNING_KEY is not set}"
 HERE=$(cd "$(dirname "$0")" && pwd)
+compgen -G "$ART/*__*/*.deb" >/dev/null || { echo "no <package>__<dist>/*.deb in $ART" >&2; ls -laR "$ART" >&2; exit 1; }
 
 export GNUPGHOME; GNUPGHOME=$(mktemp -d)
 WORK=$(mktemp -d); trap 'rm -rf "$WORK" "$GNUPGHOME"' EXIT
