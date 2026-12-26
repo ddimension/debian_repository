@@ -1,0 +1,181 @@
+Package: amtctl
+Architecture: i386
+Version: 0.1.1
+Priority: optional
+Section: admin
+Maintainer: ddimension <ddimension@users.noreply.github.com>
+Installed-Size: 6004
+Filename: pool/trixie/main/a/amtctl/amtctl_0.1.1_i386.deb
+Size: 1992660
+MD5sum: 239ce4b209176534e16e7572138abcbe
+SHA1: 71ffdf1ff68f3a3eece932db398e7c1c1ad27c04
+SHA256: 9271c05fc1710b7b936f75017f6d1017e096f552c6638d5b46603d5039435e36
+SHA512: e566525d53170d79dca02fd2a01d902e5e111a0c6be5f7b06d77304cd3ad09f1b2ff27e4e3def0c8b04ba07265a21e509e713f4f05d653b20fd43032bb6de6ce
+Homepage: https://github.com/ddimension/intel-amt
+Description: ipmitool-style command line client for Intel AMT
+ amtctl talks to Intel AMT locally through /dev/mei0 (AMTHI and WS-MAN over
+ LME, no LMS needed) or over the network (WS-MAN on 16992/16993): power and
+ boot control, Serial-over-LAN, IDE-R/USB-R, KVM proxy for VNC viewers,
+ network settings, event log, users and clock sync.
+ .
+ Static binary. The timer amt-time-sync.timer (keeps the AMT clock in sync
+ with the host) is installed but not enabled.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 265456
+MD5sum: 640d460e2848d1f4c5d8d071162ad49e
+SHA1: c9dd10da4ecbb15fe66f4dc5f710d9962c0926d3
+SHA256: c62ed337707488f8f0561ff102b08116a6753381ea1a866a79268f5d1ed16c1d
+SHA512: 0740bc30806cd522d234423b0770ce3ea192354a550428963d1964ad6a3f55bed3986675f67124075f72b6e816e94b75b456c65c839a12697eea30e23d547d6b
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 265492
+MD5sum: 910dd18eb0de94092b0113fe01e01cff
+SHA1: e368cb6a9b5ae38f5ecf6a88209c51355e591b8b
+SHA256: b115fd3cc9991e6eea24b6ae2d03943b8613f03830e525178926af828ca4b853
+SHA512: 7b571cc2c3b91b98920a755e9ff04192f1309e350302ffa3790c9377882985a0ea1eb2668ef7f6f77af63613c6e07e49511de3662d925743e6eaf88a98b445b1
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 576084
+MD5sum: d289b8c5bcb777f82d1ad2b6b6ec1eb8
+SHA1: 2e2e005e2d02413271b24e1ab585109d7ed882f7
+SHA256: abafca116437025c269712a2738971d51bb619f3e57263e7f8ca202383e38d51
+SHA512: 9eec17dd695ca8a4207b92e3d2932d2db3af8f1b183bfd0c30a1000b0b67dbd90e32814809b94f2cdb368b1a1e51b46eb925e249230e0e3bded1bbe644d3984e
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 576108
+MD5sum: e37f2d2d4a6c6b4a6250f3e6914477dc
+SHA1: 1ec2dfb054c1bbcc2615ed8b9f543aa78150d7e4
+SHA256: 2a69deab7c2fffde541d890e84c463daddb95f1dd46a693669efe7bd43a047d7
+SHA512: 8e9cab5f723ca36b91a258ff8224be1bef673ca16c050e451734634a0ef8df9beebd02be54cf2135e4b5d363ab60ba78da13f713afeca2d80e00767737ff8411
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 741800
+MD5sum: 2bf086aa48ba229f8ddc3db7f880142d
+SHA1: 8a338412f10b15b9465fc83f8d3b857ce8882c37
+SHA256: f8602ac60fd1b3cbdf5ec70c1d4fe9adf09228ac7e802b44edaf87221abced7f
+SHA512: 656343fa96912c0d8eee546aca71db0d97461a7d5d0c00a94585faff88b92bb4fbf63c35db13e29cde00be92bf8bd2ce8b253950a012df5855ef8d1d75c32cd8
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 741952
+MD5sum: ca8679f56b5517a53e23c0d2281ec12f
+SHA1: 3ebd1acb6fab7a0a67069e880908a9c04ad097c9
+SHA256: 887d1e52f0a55f10eece4e453ded2eee48fd0afe217e63473dcc923382c0f242
+SHA512: bb353e8e5b73059485aed6f51e79a6fac6a409d0c35c304c1e4bb68f52f7e82af7f1dfaf0517202e7451b3ce60e1cd4dddc2fdfe087e657862bfc25edf243c89
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+

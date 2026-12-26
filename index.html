@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ddimension Debian repository</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:60rem;margin:2rem auto;padding:0 1rem;color:#222}
+pre{background:#f4f4f4;padding:.8rem;overflow-x:auto} code{font-size:13px}
+table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #ddd;padding:.3rem .5rem;text-align:left;vertical-align:top}
+@media (prefers-color-scheme:dark){body{background:#111;color:#ddd} pre{background:#222} td,th{border-color:#333}}
+</style></head><body>
+<h1>ddimension Debian repository</h1>
+<p>Signed APT repository, built by GitHub Actions from
+<a href="https://github.com/ddimension/debian_repository">ddimension/debian_repository</a>.
+Distributions: trixie.</p>
+<h2>Set up</h2>
+<pre>sudo curl -fsSLo /usr/share/keyrings/ddimension-archive-keyring.gpg \
+    https://ddimension.github.io/debian_repository/ddimension-archive-keyring.gpg
+sudo tee /etc/apt/sources.list.d/ddimension.sources &lt;&lt;EOF
+Types: deb deb-src
+URIs: https://ddimension.github.io/debian_repository
+Suites: trixie
+Components: main
+Signed-By: /usr/share/keyrings/ddimension-archive-keyring.gpg
+EOF
+sudo apt update</pre>
+<p>Debug symbols: add <code>debug</code> to <code>Components</code>.
+To prefer these packages over Debian's own of the same name, pin
+<code>release o=ddimension</code> (see the repository README).</p>
+<h2>Packages</h2>
+<table><tr><th>Dist</th><th>Source</th><th>Version</th><th>Binary packages</th></tr>
+<tr><td>trixie</td><td><b>amtctl</b></td><td><code>0.1.1</code></td><td>amtctl</td></tr>
+<tr><td>trixie</td><td><b>asterisk</b></td><td><code>1:22.12.0+dfsg+~cs6.17.60671434-0~av1</code></td><td>asterisk, asterisk-modules, asterisk-dahdi, asterisk-ooh323, asterisk-mp3, asterisk-mysql, asterisk-mobile, asterisk-tests, asterisk-doc, asterisk-dev, asterisk-config</td></tr>
+<tr><td>trixie</td><td><b>asterisk</b></td><td><code>1:22.12.0+dfsg+~cs6.17.60671434-0~av2</code></td><td>asterisk, asterisk-modules, asterisk-dahdi, asterisk-ooh323, asterisk-mp3, asterisk-mysql, asterisk-mobile, asterisk-tests, asterisk-doc, asterisk-dev, asterisk-dev-pjproject, asterisk-config</td></tr>
+<tr><td>trixie</td><td><b>asterisk-ims</b></td><td><code>0.4.1+sw6.0.1.6.deb13u9-0~av1</code></td><td>ims-netd, asterisk-ims, strongswan-ims-plugins</td></tr>
+<tr><td>trixie</td><td><b>asterisk-ims</b></td><td><code>0.4.2+sw6.0.1.6.deb13u9-0~av1</code></td><td>ims-netd, asterisk-ims, strongswan-ims-plugins</td></tr>
+<tr><td>trixie</td><td><b>asterisk-ims</b></td><td><code>0.4.3+sw6.0.1.6.deb13u9-0~av1</code></td><td>ims-netd, asterisk-ims, strongswan-ims-plugins</td></tr>
+<tr><td>trixie</td><td><b>rsim-card</b></td><td><code>0.1.1+p28-0~av1</code></td><td>rsim-card</td></tr>
+<tr><td>trixie</td><td><b>sesa</b></td><td><code>0.2.17</code></td><td>sesa</td></tr>
+<tr><td>trixie</td><td><b>sesa</b></td><td><code>0.2.18</code></td><td>sesa</td></tr>
+<tr><td>trixie</td><td><b>sesa</b></td><td><code>0.3.0</code></td><td>sesa</td></tr>
+<tr><td>trixie</td><td><b>sesa-gui</b></td><td><code>0.2.17</code></td><td>sesa-gui</td></tr>
+<tr><td>trixie</td><td><b>sesa-gui</b></td><td><code>0.2.18</code></td><td>sesa-gui</td></tr>
+<tr><td>trixie</td><td><b>sesa-gui</b></td><td><code>0.3.0</code></td><td>sesa-gui</td></tr>
+<tr><td>trixie</td><td><b>snapcast</b></td><td><code>0.35.0+git20261219171226.83d8da45-0~av1</code></td><td>snapclient, snapserver</td></tr>
+<tr><td>trixie</td><td><b>tvheadend</b></td><td><code>4.3-3244~g9c5271ed9~trixie</code></td><td>tvheadend, tvheadend-dbg</td></tr>
+<tr><td>trixie</td><td><b>tvheadend</b></td><td><code>4.3-3245~g7f1b04c2b~trixie</code></td><td>tvheadend, tvheadend-dbg</td></tr>
+</table>
+</body></html>

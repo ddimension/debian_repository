@@ -1,0 +1,1235 @@
+Package: amtctl
+Architecture: amd64
+Version: 0.1.1
+Priority: optional
+Section: admin
+Maintainer: ddimension <ddimension@users.noreply.github.com>
+Installed-Size: 6168
+Filename: pool/trixie/main/a/amtctl/amtctl_0.1.1_amd64.deb
+Size: 2091340
+MD5sum: cb8aad8f839d39db218bec7f79e9433d
+SHA1: 4d12cc3f6f66515dca756aca6fd0333659364434
+SHA256: f0c260bbc367ebdc34d65812ca893196fd0757aeb4eabf0670262eaf63e0c4b3
+SHA512: 7c835c88b1eaebefa6b84c829d23758e690c7b0020491eacc523327e85dbb7de27b05c6122ddaef954de44ceb1a91d3b71e403ceb48011b87af8842b57fb3566
+Homepage: https://github.com/ddimension/intel-amt
+Description: ipmitool-style command line client for Intel AMT
+ amtctl talks to Intel AMT locally through /dev/mei0 (AMTHI and WS-MAN over
+ LME, no LMS needed) or over the network (WS-MAN on 16992/16993): power and
+ boot control, Serial-over-LAN, IDE-R/USB-R, KVM proxy for VNC viewers,
+ network settings, event log, users and clock sync.
+ .
+ Static binary. The timer amt-time-sync.timer (keeps the AMT clock in sync
+ with the host) is installed but not enabled.
+
+Package: asterisk-ims
+Architecture: amd64
+Version: 0.4.1+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 162
+Depends: libc6 (>= 2.38), asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2)
+Recommends: ims-netd (>= 0.4.0)
+Breaks: ims-netd (<< 0.4.0)
+Filename: pool/trixie/main/a/asterisk-ims/asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 64284
+MD5sum: f282e534c304989fc15b2c0d2b60972a
+SHA1: df634cf99ff3e84650cc77e5d2bbfc8900b74530
+SHA256: 1a4ee5d69303e913b397d7fa72c859f6a85e955bf88df5f08e509ee0c82dd8fb
+SHA512: 90dbcf2d827391b0a6daa22dacc68693ada24075e2d6f477e94ef41b94bb905f4718d84a16efaef7a23d7d27db31c35304670e9fadf01038338dd8759c67cc3d
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: IMS over VoWiFi for Asterisk: the PJSIP module
+ res_pjsip_ims makes the number of a SIM an Asterisk line: it registers
+ with the operator's IMS (IMS-AKA, sec-agree) through the tunnel ims-netd
+ keeps up, and carries the line's calls as a PJSIP endpoint, the media in
+ the line's network namespace.
+ .
+ Built against the pjproject of the Asterisk package it depends on (patch
+ 9998 of asterisk-debian): rebuilt for every Asterisk release.
+
+Package: asterisk-ims
+Architecture: amd64
+Version: 0.4.2+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 162
+Depends: libc6 (>= 2.38), asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2)
+Recommends: ims-netd (>= 0.4.0)
+Breaks: ims-netd (<< 0.4.0)
+Filename: pool/trixie/main/a/asterisk-ims/asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 64784
+MD5sum: 54ba61a156b88a3e2ac60e1cf19dd610
+SHA1: 98066b1bd44691716edad163721cfe145e14424f
+SHA256: 8d947a68b9c018a0531e83b82f1372180a93fe1708f79c40253d3a25addeee5c
+SHA512: a06cfcac94b9f3b59e286cbde5459956f17f7b63693736bca1eedcba1f421b1068a5a1ac4b91a23271b6d86735ecc0bd74652657eec521d2cd20800939ad6c65
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: IMS over VoWiFi for Asterisk: the PJSIP module
+ res_pjsip_ims makes the number of a SIM an Asterisk line: it registers
+ with the operator's IMS (IMS-AKA, sec-agree) through the tunnel ims-netd
+ keeps up, and carries the line's calls as a PJSIP endpoint, the media in
+ the line's network namespace.
+ .
+ Built against the pjproject of the Asterisk package it depends on (patch
+ 9998 of asterisk-debian): rebuilt for every Asterisk release.
+
+Package: asterisk-ims
+Architecture: amd64
+Version: 0.4.3+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 163
+Depends: libc6 (>= 2.38), asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2)
+Recommends: ims-netd (>= 0.4.0)
+Breaks: ims-netd (<< 0.4.0)
+Filename: pool/trixie/main/a/asterisk-ims/asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 64872
+MD5sum: e08dca1e0ba83f711c0a2637ecd6c644
+SHA1: 2d0528ca804789253f9417f0a4acf827e4bb119a
+SHA256: 4d46f327ca76cc901d38a345c68d04481325ba0f82914400305fbc22a050eaa1
+SHA512: 717b61019219638834fd6c12830694418c86cace9937ed3f05ad7d53d112e26be62158d587d1e4a7d0f39fb2e112163c6c84a893f3cbb160d0cfe4065208dddd
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: IMS over VoWiFi for Asterisk: the PJSIP module
+ res_pjsip_ims makes the number of a SIM an Asterisk line: it registers
+ with the operator's IMS (IMS-AKA, sec-agree) through the tunnel ims-netd
+ keeps up, and carries the line's calls as a PJSIP endpoint, the media in
+ the line's network namespace.
+ .
+ Built against the pjproject of the Asterisk package it depends on (patch
+ 9998 of asterisk-debian): rebuilt for every Asterisk release.
+
+Package: ims-netd
+Architecture: amd64
+Version: 0.4.1+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Source: asterisk-ims
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 196
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libjson-c5 (>= 0.15), libssl3t64 (>= 3.0.0), adduser, charon-systemd, libstrongswan-extra-plugins, strongswan-ims-plugins (= 0.4.1+sw6.0.1.6.deb13u9-0~av1)
+Recommends: ca-certificates
+Suggests: rsim-card
+Filename: pool/trixie/main/a/asterisk-ims/ims-netd_0.4.1+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 86556
+MD5sum: 0ae7d5db2bac0c580eb9bec1e1f6ac38
+SHA1: ccff63bf7e47a6d92adcfe64d91c706be1957f75
+SHA256: 309b47cfd33c22004ecbbff5319693d1f21c7304f67873d0fcea33d68dba954b
+SHA512: 58badeaad8049f75c99d7183182ed4d215497ce6113da046e2227b0e3869f61f11f6185f89854423dd18f0dd6a9e9a724630c0f661a4bf361dec8ef8f535015e
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: IMS over VoWiFi for Asterisk: the network helper
+ ims-netd makes a SIM's number usable as a line by Asterisk over VoWiFi.
+ It owns everything that needs privileges: the SIM's authentication (AKA,
+ through a wwand router's wwand.simauth over HTTPS, or a card reader of
+ the host through rsim-card), the IPsec tunnel to
+ the operator's ePDG (charon over vici), a network namespace per line with
+ an XFRM interface, the IMS sec-agree SAs (3GPP TS 33.203) and the sockets
+ inside the line's namespace, passed to Asterisk over a Unix socket.
+ .
+ `ims-netd -t` checks a setup; /usr/share/doc/ims-netd/admin.md describes
+ it step by step.
+
+Package: ims-netd
+Architecture: amd64
+Version: 0.4.2+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Source: asterisk-ims
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 196
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libjson-c5 (>= 0.15), libssl3t64 (>= 3.0.0), adduser, charon-systemd, libstrongswan-extra-plugins, strongswan-ims-plugins (= 0.4.2+sw6.0.1.6.deb13u9-0~av1)
+Recommends: ca-certificates
+Suggests: rsim-card
+Filename: pool/trixie/main/a/asterisk-ims/ims-netd_0.4.2+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 87304
+MD5sum: 05c7f33fc72336341209790be6a8d087
+SHA1: 33ff586eddf77f743b0498f0721e8c2104256dc1
+SHA256: 94d6c398ebabbe083d03983683b7d5a54abd0115853f31974063d06519cc0edf
+SHA512: eebaecd9fcea142428296656e90f6cd2760d2dd8e9eaca65b2e9a5c5c7b50e2261939337160fa153534594dfd50f9a5b1ffaf472e97a7e32b700a7892d7a7530
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: IMS over VoWiFi for Asterisk: the network helper
+ ims-netd makes a SIM's number usable as a line by Asterisk over VoWiFi.
+ It owns everything that needs privileges: the SIM's authentication (AKA,
+ through a wwand router's wwand.simauth over HTTPS, or a card reader of
+ the host through rsim-card), the IPsec tunnel to
+ the operator's ePDG (charon over vici), a network namespace per line with
+ an XFRM interface, the IMS sec-agree SAs (3GPP TS 33.203) and the sockets
+ inside the line's namespace, passed to Asterisk over a Unix socket.
+ .
+ `ims-netd -t` checks a setup; /usr/share/doc/ims-netd/admin.md describes
+ it step by step.
+
+Package: ims-netd
+Architecture: amd64
+Version: 0.4.3+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Source: asterisk-ims
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 197
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libjson-c5 (>= 0.15), libssl3t64 (>= 3.0.0), adduser, charon-systemd, libstrongswan-extra-plugins, strongswan-ims-plugins (= 0.4.3+sw6.0.1.6.deb13u9-0~av1)
+Recommends: ca-certificates
+Suggests: rsim-card
+Filename: pool/trixie/main/a/asterisk-ims/ims-netd_0.4.3+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 87480
+MD5sum: da0d217ccc65968116e1dca263c5dc6d
+SHA1: f00c00afad303e5d3ce4a275370f945670296a9f
+SHA256: ff0f5cb0ef02756c457ef3f79dee1e071d739313a8f2e23c62d5cbd235f0a00e
+SHA512: 3ac23a397df75460ab92163951bad06d5ca9698d5da7e66f59e6684438d1ed54885f20e76df661de6d62c995b53aaef846625c930ab2d37d1918794ce5dec3be
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: IMS over VoWiFi for Asterisk: the network helper
+ ims-netd makes a SIM's number usable as a line by Asterisk over VoWiFi.
+ It owns everything that needs privileges: the SIM's authentication (AKA,
+ through a wwand router's wwand.simauth over HTTPS, or a card reader of
+ the host through rsim-card), the IPsec tunnel to
+ the operator's ePDG (charon over vici), a network namespace per line with
+ an XFRM interface, the IMS sec-agree SAs (3GPP TS 33.203) and the sockets
+ inside the line's namespace, passed to Asterisk over a Unix socket.
+ .
+ `ims-netd -t` checks a setup; /usr/share/doc/ims-netd/admin.md describes
+ it step by step.
+
+Package: strongswan-ims-plugins
+Architecture: amd64
+Version: 0.4.1+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Source: asterisk-ims
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 74
+Depends: libc6 (>= 2.25), charon-systemd (>= 6.0.1-6+deb13u9), charon-systemd (<< 6.0.1.1~), libcharon-extra-plugins (>= 6.0.1-6+deb13u9), libcharon-extra-plugins (<< 6.0.1.1~)
+Filename: pool/trixie/main/a/asterisk-ims/strongswan-ims-plugins_0.4.1+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 15204
+MD5sum: eee02d8c1ac104f20e02c5ab6450f8ab
+SHA1: bbc3bc88ab1ee0ece321209fe13d701e31138237
+SHA256: 3865a54c37c8d9ac240d5556e5dab7c9d235c947eb75c4342bcfcc7353d5853c
+SHA512: 39df5dc973fd0ba2cc0d9768ae668d70c1f1fb4388f2d85f17833dab3b520fc415a9baecec470d7296137535245a3cc76706413a31962bc00379f81a39052f4a
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: strongSwan plugins for IMS over VoWiFi (asterisk-ims)
+ Plugins for Debian's charon, used by ims-netd:
+  - ext-aka: EAP-AKA with a SIM reached through an external program;
+  - epdg-idr: accepts the identity an ePDG answers with although the IMS
+    APN was sent as IDr (TS 24.302 7.2.2);
+  - ims-pcscf: requests the P-CSCF addresses (RFC 7651) and publishes them
+    per IKE_SA for ims-netd.
+ .
+ Built against the strongSwan version of the distribution; the
+ dependency pins its upstream version.
+
+Package: strongswan-ims-plugins
+Architecture: amd64
+Version: 0.4.2+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Source: asterisk-ims
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 79
+Depends: libc6 (>= 2.25), charon-systemd (>= 6.0.1-6+deb13u9), charon-systemd (<< 6.0.1.1~), libcharon-extra-plugins (>= 6.0.1-6+deb13u9), libcharon-extra-plugins (<< 6.0.1.1~)
+Filename: pool/trixie/main/a/asterisk-ims/strongswan-ims-plugins_0.4.2+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 16352
+MD5sum: 696744f8402898d72b307865cc72d3f9
+SHA1: 87ce5ec6c0c786cde71118965ccf6d14c5ab2c39
+SHA256: f017efc597e331ea7f2317aa97261d9a2abf89469e43d064b58a345ad935e69c
+SHA512: 18ab11ffd4b49bb43604cb168e1d186f2200fba36b422b572aeff858b271923c3e61d1d7d042b0a2f463eacf64e8eb9210540a1123939f3769f3b7a72833c6fb
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: strongSwan plugins for IMS over VoWiFi (asterisk-ims)
+ Plugins for Debian's charon, used by ims-netd:
+  - ext-aka: EAP-AKA with a SIM reached through an external program;
+  - epdg-idr: accepts the identity an ePDG answers with although the IMS
+    APN was sent as IDr (TS 24.302 7.2.2);
+  - ims-pcscf: requests the P-CSCF addresses (RFC 7651) and publishes them
+    per IKE_SA for ims-netd.
+ .
+ Built against the strongSwan version of the distribution; the
+ dependency pins its upstream version.
+
+Package: strongswan-ims-plugins
+Architecture: amd64
+Version: 0.4.3+sw6.0.1.6.deb13u9-0~av1
+Priority: optional
+Section: comm
+Source: asterisk-ims
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 80
+Depends: libc6 (>= 2.25), charon-systemd (>= 6.0.1-6+deb13u9), charon-systemd (<< 6.0.1.1~), libcharon-extra-plugins (>= 6.0.1-6+deb13u9), libcharon-extra-plugins (<< 6.0.1.1~)
+Filename: pool/trixie/main/a/asterisk-ims/strongswan-ims-plugins_0.4.3+sw6.0.1.6.deb13u9-0~av1_amd64.deb
+Size: 16520
+MD5sum: f4e8346aee2aa6ddcf914e4e441f82cc
+SHA1: 5078e63b8d9434c7c0ecc75e0cc3548e9d2e24bd
+SHA256: c23bfd2a2a665673babb28c9e4c5acac642f6eec142ba02441e0217324ee3761
+SHA512: 45eed1458ec35884ce8cd657ba0cbc3770b4a212e53080815d3d0361c941023224aa07d9caa8a367835846857c9be634eb66b6340cd9308c5d3a3b64b63ecdaf
+Homepage: https://github.com/ddimension/asterisk-ims
+Description: strongSwan plugins for IMS over VoWiFi (asterisk-ims)
+ Plugins for Debian's charon, used by ims-netd:
+  - ext-aka: EAP-AKA with a SIM reached through an external program;
+  - epdg-idr: accepts the identity an ePDG answers with although the IMS
+    APN was sent as IDr (TS 24.302 7.2.2);
+  - ims-pcscf: requests the P-CSCF addresses (RFC 7651) and publishes them
+    per IKE_SA for ims-netd.
+ .
+ Built against the strongSwan version of the distribution; the
+ dependency pins its upstream version.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 265456
+MD5sum: 640d460e2848d1f4c5d8d071162ad49e
+SHA1: c9dd10da4ecbb15fe66f4dc5f710d9962c0926d3
+SHA256: c62ed337707488f8f0561ff102b08116a6753381ea1a866a79268f5d1ed16c1d
+SHA512: 0740bc30806cd522d234423b0770ce3ea192354a550428963d1964ad6a3f55bed3986675f67124075f72b6e816e94b75b456c65c839a12697eea30e23d547d6b
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 265492
+MD5sum: 910dd18eb0de94092b0113fe01e01cff
+SHA1: e368cb6a9b5ae38f5ecf6a88209c51355e591b8b
+SHA256: b115fd3cc9991e6eea24b6ae2d03943b8613f03830e525178926af828ca4b853
+SHA512: 7b571cc2c3b91b98920a755e9ff04192f1309e350302ffa3790c9377882985a0ea1eb2668ef7f6f77af63613c6e07e49511de3662d925743e6eaf88a98b445b1
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-dahdi
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 885
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), dahdi, libc6 (>= 2.38), libopenr2-3 (>= 1.3.2), libpri1.4 (>= 1.4.15), libss7-2.0 (>= 2.0.0), libtonezone2.0 (>= 1:2.2.1.1)
+Breaks: asterisk-modules (<< 1:11.6.0~dfsg-2)
+Replaces: asterisk-modules (<< 1:11.6.0~dfsg-2)
+Filename: pool/trixie/main/a/asterisk/asterisk-dahdi_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 334536
+MD5sum: 94be8de0839195961ba182ddfbbe81cf
+SHA1: 7abcc7711d42bcf2c7dd15f15f1e59164eac4f32
+SHA256: 0f955d13193e91b27fba909c703d716ec8f7aa361ab70ce254af0c7dd888cc13
+SHA512: 140fcc79e9db6c8e63e2bfdffad84396a9bd13fdc6c6c8555a4b6b3ab43b2aca2df5efeb2d2f23083e819b3c17d8f8799168cd6ebc58050d917920c35dd4ad20
+Homepage: https://www.asterisk.org/
+Description: DAHDI devices support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package includes the DAHDI channel driver (chan_dahdi.so)
+ and a number of other Asterisk modules that require DAHDI support.
+ They will not be useful without kernel-level DAHDI support.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-dahdi
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 885
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), dahdi, libc6 (>= 2.38), libopenr2-3 (>= 1.3.2), libpri1.4 (>= 1.4.15), libss7-2.0 (>= 2.0.0), libtonezone2.0 (>= 1:2.2.1.1)
+Breaks: asterisk-modules (<< 1:11.6.0~dfsg-2)
+Replaces: asterisk-modules (<< 1:11.6.0~dfsg-2)
+Filename: pool/trixie/main/a/asterisk/asterisk-dahdi_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 334364
+MD5sum: ea4c680e017b0953f2c6d67e583babe0
+SHA1: 461d56ae781e112c30ed5a545c2045eb4c5309a2
+SHA256: f1c30ec5789d33b383648a1c37a0e73c8fd002eefac51344a246ec43f788aeaa
+SHA512: 5a6d1921e82bf845f0aad3867d6e58fd925207bbfae1fc0a587c0ab495b3ac96938773dd94d4ac70304867ef6e18cee0d67bdb50daa1b48c61675745fa8c2e03
+Homepage: https://www.asterisk.org/
+Description: DAHDI devices support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package includes the DAHDI channel driver (chan_dahdi.so)
+ and a number of other Asterisk modules that require DAHDI support.
+ They will not be useful without kernel-level DAHDI support.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-dev-pjproject
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 4550
+Depends: asterisk-dev (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2)
+Filename: pool/trixie/main/a/asterisk/asterisk-dev-pjproject_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 650684
+MD5sum: 797d6288f4d0335580cd0fa0c161beb0
+SHA1: bfc7b3727993599b2c46c1292dee1befda8a9d24
+SHA256: e2658e7c0f3be5da33a7121350cfcaa4aeb30865e24363d19d019b95798af900
+SHA512: fef9e1f21a951866aba34aee7e11bebd0d6631fe000260be5289d371d34b07b4c303343daa2442df58538af3910cf3e655900e50634ee6ddd7760670939ab361
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk: the bundled pjproject
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the headers of the pjproject library bundled
+ with Asterisk, configured for this architecture, and a pkg-config file
+ (asterisk-pjproject), for out-of-tree modules that use pjsip.
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 576084
+MD5sum: d289b8c5bcb777f82d1ad2b6b6ec1eb8
+SHA1: 2e2e005e2d02413271b24e1ab585109d7ed882f7
+SHA256: abafca116437025c269712a2738971d51bb619f3e57263e7f8ca202383e38d51
+SHA512: 9eec17dd695ca8a4207b92e3d2932d2db3af8f1b183bfd0c30a1000b0b67dbd90e32814809b94f2cdb368b1a1e51b46eb925e249230e0e3bded1bbe644d3984e
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 576108
+MD5sum: e37f2d2d4a6c6b4a6250f3e6914477dc
+SHA1: 1ec2dfb054c1bbcc2615ed8b9f543aa78150d7e4
+SHA256: 2a69deab7c2fffde541d890e84c463daddb95f1dd46a693669efe7bd43a047d7
+SHA512: 8e9cab5f723ca36b91a258ff8224be1bef673ca16c050e451734634a0ef8df9beebd02be54cf2135e4b5d363ab60ba78da13f713afeca2d80e00767737ff8411
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 741800
+MD5sum: 2bf086aa48ba229f8ddc3db7f880142d
+SHA1: 8a338412f10b15b9465fc83f8d3b857ce8882c37
+SHA256: f8602ac60fd1b3cbdf5ec70c1d4fe9adf09228ac7e802b44edaf87221abced7f
+SHA512: 656343fa96912c0d8eee546aca71db0d97461a7d5d0c00a94585faff88b92bb4fbf63c35db13e29cde00be92bf8bd2ce8b253950a012df5855ef8d1d75c32cd8
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 741952
+MD5sum: ca8679f56b5517a53e23c0d2281ec12f
+SHA1: 3ebd1acb6fab7a0a67069e880908a9c04ad097c9
+SHA256: 887d1e52f0a55f10eece4e453ded2eee48fd0afe217e63473dcc923382c0f242
+SHA512: bb353e8e5b73059485aed6f51e79a6fac6a409d0c35c304c1e4bb68f52f7e82af7f1dfaf0517202e7451b3ce60e1cd4dddc2fdfe087e657862bfc25edf243c89
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: asterisk-mobile
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 236
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), libbluetooth3 (>= 4.91), libc6 (>= 2.38)
+Filename: pool/trixie/main/a/asterisk/asterisk-mobile_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 103348
+MD5sum: fc792856faec2265f404a7ef2ece1d27
+SHA1: ed71ab5168a8f3120381ef067315205f8c6f6c7b
+SHA256: f26e66761c99c21c556b62e1692e76e83a0b7e99df996589661a16c20925f6f5
+SHA512: 90dc72bb4ffa0c0f3a24bf2376798ebe355c11bd11b2d9faeefaf47d140ac3f5d0a3db259771c0badd495476c6fb4e065664619871b5a69a77c37009a9eb696b
+Homepage: https://www.asterisk.org/
+Description: Bluetooth phone support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides support
+ for connecting Bluetooth devices to the Asterisk PBX.
+ It allows you to:
+   * Send and receive PSTN calls and SMS messages
+     over a Bluetooth phone.
+   * Use a Bluetooth handset as a local phone
+     connected to your PBX.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-mobile
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 236
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), libbluetooth3 (>= 4.91), libc6 (>= 2.38)
+Filename: pool/trixie/main/a/asterisk/asterisk-mobile_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 103492
+MD5sum: 4fec1a1026a79c9459d00854b0c5fa08
+SHA1: 3902b073188c32cd1e5251270bb499725cb739a7
+SHA256: 4f8c7dbe500635f70c7025ca31fa5b4f68ad7442882f9af6c5b5c4e73d595bc4
+SHA512: e2c55eade9262aeefc625f6635776d52949fa9cdf05b2514748958d74c5d4bca38a1b4bec8dedc37b1f285d223b460040ae5809433ac1a2c860a43e30b425df6
+Homepage: https://www.asterisk.org/
+Description: Bluetooth phone support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides support
+ for connecting Bluetooth devices to the Asterisk PBX.
+ It allows you to:
+   * Send and receive PSTN calls and SMS messages
+     over a Bluetooth phone.
+   * Use a Bluetooth handset as a local phone
+     connected to your PBX.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-modules
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: libs
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 13274
+Depends: libc6 (>= 2.38), libcodec2-1.2 (>= 1.2.0), libcurl4t64 (>= 7.16.2), libglib2.0-0t64 (>= 2.12.0), libgmime-3.0-0t64 (>= 3.0.0), libgsm1 (>= 1.0.18), libical3t64 (>= 3.0.0), libiksemel3 (>= 1.2), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libjwt2 (>= 1.10.1), libldap2 (>= 2.6.2), liblua5.1-0 (>= 5.1.3), libneon27t64, libodbc2 (>= 2.3.1), libogg0 (>= 1.1.0), libopencore-amrnb0 (>= 0.1.6), libopencore-amrwb0 (>= 0.1.6), libopus0 (>= 1.1), libopusenc0 (>= 0.2.1), libopusfile0 (>= 0.5), libportaudio2 (>= 19+svn20101113), libpq5, libradcli4 (>= 1.2.11), libresample1 (>= 0.1.3), libsnmp40t64 (>= 5.9.4+dfsg), libspandsp2t64 (>= 0.0.6~pre18), libspeex1 (>= 1.2~), libspeexdsp1 (>= 1.2.1), libsqlite3-0 (>= 3.20.0), libsrtp2-1 (>= 2.0.0), libssl3t64 (>= 3.0.0), libsybdb5 (>= 0.63), libunbound8 (>= 1.8.0), libvo-amrwbenc0 (>= 0.1.3), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvorbisfile3 (>= 1.1.2), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Breaks: asterisk-opus (<< 13.7+20171009-2+), asterisk-voicemail (<< 1:18), asterisk-voicemail-imapstorage (<< 1:18), asterisk-voicemail-odbcstorage (<< 1:18)
+Replaces: asterisk-opus (<< 13.7+20171009-2+), asterisk-voicemail (<< 1:18), asterisk-voicemail-imapstorage (<< 1:18), asterisk-voicemail-odbcstorage (<< 1:18)
+Filename: pool/trixie/main/a/asterisk/asterisk-modules_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 2940056
+MD5sum: b873be2029b68207a58ff685a55c62ce
+SHA1: 7f01b735655a58a2b3e5dbfbf0f4ffb8ad068681
+SHA256: b9f49665c26d584ad143bc9199f174da2da4ab1275becb4c678aaf9d63b0d3aa
+SHA512: aab3fd50e2a0e7d8133a9c36927cf678e7df06aaaa0a8ade89f5a72b69a54033a5a29480ef1edd44a266f04ef6370adb0017ab24078649197d49b053610ac3f2
+Homepage: https://www.asterisk.org/
+Description: loadable modules for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package includes most of the Asterisk loadable modules.
+ There is normally no need to explicitly install it.
+
+Package: asterisk-modules
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: libs
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 13274
+Depends: libc6 (>= 2.38), libcodec2-1.2 (>= 1.2.0), libcurl4t64 (>= 7.16.2), libglib2.0-0t64 (>= 2.12.0), libgmime-3.0-0t64 (>= 3.0.0), libgsm1 (>= 1.0.18), libical3t64 (>= 3.0.0), libiksemel3 (>= 1.2), libjack-jackd2-0 (>= 1.9.10+20150825) | libjack-0.125, libjwt2 (>= 1.10.1), libldap2 (>= 2.6.2), liblua5.1-0 (>= 5.1.3), libneon27t64, libodbc2 (>= 2.3.1), libogg0 (>= 1.1.0), libopencore-amrnb0 (>= 0.1.6), libopencore-amrwb0 (>= 0.1.6), libopus0 (>= 1.1), libopusenc0 (>= 0.2.1), libopusfile0 (>= 0.5), libportaudio2 (>= 19+svn20101113), libpq5, libradcli4 (>= 1.2.11), libresample1 (>= 0.1.3), libsnmp40t64 (>= 5.9.4+dfsg), libspandsp2t64 (>= 0.0.6~pre18), libspeex1 (>= 1.2~), libspeexdsp1 (>= 1.2.1), libsqlite3-0 (>= 3.20.0), libsrtp2-1 (>= 2.0.0), libssl3t64 (>= 3.0.0), libsybdb5 (>= 0.63), libunbound8 (>= 1.8.0), libvo-amrwbenc0 (>= 0.1.3), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libvorbisfile3 (>= 1.1.2), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Breaks: asterisk-opus (<< 13.7+20171009-2+), asterisk-voicemail (<< 1:18), asterisk-voicemail-imapstorage (<< 1:18), asterisk-voicemail-odbcstorage (<< 1:18)
+Replaces: asterisk-opus (<< 13.7+20171009-2+), asterisk-voicemail (<< 1:18), asterisk-voicemail-imapstorage (<< 1:18), asterisk-voicemail-odbcstorage (<< 1:18)
+Filename: pool/trixie/main/a/asterisk/asterisk-modules_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 2941044
+MD5sum: b1c002e7266f1568848919d121f71123
+SHA1: 1eee6f6ad115a5588f41d7d72fd0a85854f2a68e
+SHA256: d4e0ef43eb3ae5985a733d06c6d188dd48e587fbf187b53c07200f8f42c27b53
+SHA512: dfcc8c94657e0ed434bc3758d86b9e2a647975f6e042fed603c3c231a459399d1e36641a8d41ac4d20e1ac9f13150817ec659413dcedd37a421396a6a2b0c012
+Homepage: https://www.asterisk.org/
+Description: loadable modules for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package includes most of the Asterisk loadable modules.
+ There is normally no need to explicitly install it.
+
+Package: asterisk-mp3
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 203
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), libc6 (>= 2.14)
+Filename: pool/trixie/main/a/asterisk/asterisk-mp3_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 93956
+MD5sum: 13a7cb52d0eb5f5954d737e1d8b1e295
+SHA1: 8ed8431b00b32971d7ec8a2e6a45269a16264572
+SHA256: ad2cc04440bbf42354617ce65c8633746bc57ef66eade6a040d05705a429d04b
+SHA512: 25edfa90f686f8338320f1ce585a18c3f37368f285993bde5bde71173c9debd5b645430c7c76dff5275380625503f36bfb972330994507175da979ed3777437f
+Homepage: https://www.asterisk.org/
+Description: MP3 playback support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides support
+ for playing MP3-encoded files in Asterisk.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-mp3
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 203
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), libc6 (>= 2.14)
+Filename: pool/trixie/main/a/asterisk/asterisk-mp3_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 94072
+MD5sum: 97d9e6726a924b730ce22d1f058dd9bc
+SHA1: acc9b504dbd30c220157b560aaba58a3bdb14208
+SHA256: 3c8ddcb0f446c664c281f9c394912f77f07f61d79b102585bbc6b2b03906adbd
+SHA512: 969181113d22a24d183d0f54c53f24c972a3af3a27c688b759416ea8144face8521e7f15a472e1fe44042a458dd92f89c8e0f2bdffc012b8831dad2e4c78aa43
+Homepage: https://www.asterisk.org/
+Description: MP3 playback support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides support
+ for playing MP3-encoded files in Asterisk.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-mysql
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 199
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), libc6 (>= 2.38), libmariadb3 (>= 3.0.0)
+Filename: pool/trixie/main/a/asterisk/asterisk-mysql_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 90208
+MD5sum: bb3b9ed55883d4a0964609a39960e0ec
+SHA1: f9673c05d2d8df40bd4e6a089b65e7331dc299b0
+SHA256: d0e20b9c4e7fd09413d63d198a6b88e72101af62c259e40e3cc0586e7e32af83
+SHA512: 00259d1389835e25c4223fd45de9c16d8493ca6f17c69ced13aa99357d419272a3caea16ce5452b533537dbcba3df6af47d8cbbf4abfa4aeabff172b67875ce3
+Homepage: https://www.asterisk.org/
+Description: MySQL database protocol support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides support for using a MySQL database
+ to store configuration, call detail records,
+ and also provides generic access to it from the dialplan.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-mysql
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 199
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), libc6 (>= 2.38), libmariadb3 (>= 3.0.0)
+Filename: pool/trixie/main/a/asterisk/asterisk-mysql_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 90332
+MD5sum: 3651467e47476f0958bba984e3e66285
+SHA1: 6ab253c0566dbda4031a2193b8a19e7508a1397c
+SHA256: 227e9814755aaa9b0d0c6a3fdf7761233d2d2652d33a0be751fb9982d8dd5b87
+SHA512: 7f7d584211c24621edfec3e1dc3af100c35ef56a3048415bd38c364dbadb8c9e8f8965c6f84ce094e39531690cf89338500dcb323252a3b6b4b8c8b3b1120626
+Homepage: https://www.asterisk.org/
+Description: MySQL database protocol support for the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides support for using a MySQL database
+ to store configuration, call detail records,
+ and also provides generic access to it from the dialplan.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-ooh323
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1512
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), libc6 (>= 2.38)
+Filename: pool/trixie/main/a/asterisk/asterisk-ooh323_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 402964
+MD5sum: 7331acf603c91307cfb4062cda4d0993
+SHA1: 5157d08655b333ce147eb78903d4ae9eb5885190
+SHA256: 00439464f30ca4e2f124af0073c8e5daf1b6644a6f4976e7980ef3f786b7f03c
+SHA512: d90af5391e35f9491d4c9ba2dc6d745991c5196d7ccdc792a39c93988ba3bda412ac3c515a489e3ec783586dfe8495f3dddf3fa676b016ba6caeb202f1ae67d7
+Homepage: https://www.asterisk.org/
+Description: H.323 protocol support for the Asterisk PBX - ooH323c
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This channel driver (chan_ooh323c) provides support
+ for the H.323 protocol for Asterisk.
+ This is an independent implementation
+ that does not depend on OpenH323,
+ but may be less functional than the original chan_h323.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-ooh323
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1512
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), libc6 (>= 2.38)
+Filename: pool/trixie/main/a/asterisk/asterisk-ooh323_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 403192
+MD5sum: 703ce68668c9227c10751240c9201ba1
+SHA1: 815b76a26e791d15871987e6986cd722fd8039c4
+SHA256: 17da4866fda73e218d96ceaa3e68470da2a6eb8a25ffacf11211c87a962185e8
+SHA512: 23d0368f85bc965bed397575f530b9a76daee402be6ec9ff32b78336235683b2c7aecdafcbf0ea39178b4fd502f89ff2c6802a0c41ff5e81ee213ddeee2d4f45
+Homepage: https://www.asterisk.org/
+Description: H.323 protocol support for the Asterisk PBX - ooH323c
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This channel driver (chan_ooh323c) provides support
+ for the H.323 protocol for Asterisk.
+ This is an independent implementation
+ that does not depend on OpenH323,
+ but may be less functional than the original chan_h323.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-tests
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3096
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), libc6 (>= 2.38), libcurl4t64 (>= 7.16.2)
+Filename: pool/trixie/main/a/asterisk/asterisk-tests_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 619740
+MD5sum: ebaea5bceebe576b402da1e8fc7aa8f9
+SHA1: 7513f4153b539cc894870ed7d19cb42c66ff00d2
+SHA256: 2eb88080828ea5aaeed80d0f421a0a13de79dc76d7ef8617bfc274fff50c2dd6
+SHA512: 6382cc2768118d90ffef30b6b79fd3d7d379704d4eaedf5d61d198d8bee834a187e6e894c823afd255a2c9e1f3f527b560476b61a0c31772f5bd454049df926a
+Homepage: https://www.asterisk.org/
+Description: internal test modules of the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides modules
+ that run various functionality tests.
+ You would normally not install this package
+ unless you test a build of Asterisk.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk-tests
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3096
+Depends: asterisk (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), libc6 (>= 2.38), libcurl4t64 (>= 7.16.2)
+Filename: pool/trixie/main/a/asterisk/asterisk-tests_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 619828
+MD5sum: 0a639fb8f2aa7966b1160ae6f9344072
+SHA1: 0f91bfe71c5566420cd37ecb66f8d66fc84de670
+SHA256: 41e6cf44261064d3abaad481f45fb192f8ce850fdbb04c3465753359b651bf9f
+SHA512: d4ffa4f93f3b316cdc7110ec022e02d1177750937d130728aeada8d65356baf8b59d3b05e60a3206ef34def6be3d755015a4752081446abb6b00f6b9425507fb
+Homepage: https://www.asterisk.org/
+Description: internal test modules of the Asterisk PBX
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package provides modules
+ that run various functionality tests.
+ You would normally not install this package
+ unless you test a build of Asterisk.
+ .
+ For more information about the Asterisk PBX,
+ have a look at the Asterisk package.
+
+Package: asterisk
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 8718
+Provides: asterisk-abi-1fb7f5c06d7a2052e38d021b3d8ca151
+Depends: adduser, asterisk-config (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1) | asterisk-config-custom, asterisk-core-sounds-en, asterisk-modules (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av1), libc6 (>= 2.38), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.1.0), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libpopt0 (>= 1.14), libsqlite3-0 (>= 3.7.15), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), libsystemd0, liburiparser1 (>= 0.6.0), libuuid1 (>= 2.16), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25)
+Recommends: asterisk-moh-opsound-gsm, sox
+Suggests: asterisk-dahdi, asterisk-dev, asterisk-doc, asterisk-ooh323, asterisk-opus
+Filename: pool/trixie/main/a/asterisk/asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1_amd64.deb
+Size: 2500672
+MD5sum: a2dfc5909ee7fccef7916bcb020371fc
+SHA1: 6e3fcbfac8f991513c734a37bfcc653e4ad7fe9c
+SHA256: c3840f4db919e1282f3b54bb07e904660848e1bf3df1b4a55e24cf629dbdd784
+SHA512: 36a3891c72eb7f2780a9f15869283e67006c902ef7baf213cadbe025dd623757a0ba07866fc855028cc675fdf30008a7fe34a79674a7ef65031dbe083665e4cc
+Homepage: https://www.asterisk.org/
+Description: Open Source Private Branch Exchange (PBX)
+ Asterisk is an Open Source PBX and telephony toolkit.
+ It is, in a sense, middleware
+ between Internet and telephony channels on the bottom,
+ and Internet and telephony applications at the top.
+ .
+ Asterisk can be used with Voice over IP standards
+ (SIP, H.323, IAX and more),
+ or the Public Switched Telephone Network (PSTN)
+ through supported hardware.
+ .
+ Supported hardware:
+ .
+  * All Wildcard (tm) ISDN PRI cards from Digium
+  * HFC-S/HFC-4S-based ISDN BRI cards
+    (Junghanns.NET, beroNet, Digium etc.)
+  * All TDM (FXO/FXS) cards from Digium
+  * Various clones of Digium cards such as those by OpenVox
+  * Xorcom Astribank USB telephony adapter
+  * Voicetronix OpenPCI, OpenLine and OpenSwitch cards
+  * CAPI-compatible ISDN cards
+    (using the add-on package chan-capi)
+  * Tormenta T1/E1 card
+  * QuickNet Internet PhoneJack and LineJack
+ .
+ This is the main package
+ that includes the Asterisk daemon
+ and most channel drivers and applications.
+Commands: aelparse, astcanary, astdb2bdb, astdb2sqlite3, asterisk, asterisk-config-custom, astgenkey, astversion, autosupport, rasterisk, safe_asterisk, smsq
+
+Package: asterisk
+Architecture: amd64
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 8718
+Provides: asterisk-abi-1fb7f5c06d7a2052e38d021b3d8ca151
+Depends: adduser, asterisk-config (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2) | asterisk-config-custom, asterisk-core-sounds-en, asterisk-modules (= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), libc6 (>= 2.38), libcap2 (>= 1:2.10), libcrypt1 (>= 1:4.1.0), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libjansson4 (>= 2.14), libpopt0 (>= 1.14), libsqlite3-0 (>= 3.7.15), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), libsystemd0, liburiparser1 (>= 0.6.0), libuuid1 (>= 2.16), libxml2 (>= 2.7.4), libxslt1.1 (>= 1.1.25)
+Recommends: asterisk-moh-opsound-gsm, sox
+Suggests: asterisk-dahdi, asterisk-dev, asterisk-doc, asterisk-ooh323, asterisk-opus
+Filename: pool/trixie/main/a/asterisk/asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2_amd64.deb
+Size: 2500616
+MD5sum: a11f3021b0072494ff014ba02ece34c9
+SHA1: e6ca1ae22ff67915cea99a856bb5f3efcd40f3b7
+SHA256: 7eaa2850c8f15c2d150e920b4b5f7a96d855b719a873545d0828b8c83f778952
+SHA512: 2e06446f1bea8d5a4fd275b80768511a64d6a754723188354736d9230c24d5dcad18d7790df7d2f67d1227548d1a8c4f21278c14dbc264b586433c27379c02dc
+Homepage: https://www.asterisk.org/
+Description: Open Source Private Branch Exchange (PBX)
+ Asterisk is an Open Source PBX and telephony toolkit.
+ It is, in a sense, middleware
+ between Internet and telephony channels on the bottom,
+ and Internet and telephony applications at the top.
+ .
+ Asterisk can be used with Voice over IP standards
+ (SIP, H.323, IAX and more),
+ or the Public Switched Telephone Network (PSTN)
+ through supported hardware.
+ .
+ Supported hardware:
+ .
+  * All Wildcard (tm) ISDN PRI cards from Digium
+  * HFC-S/HFC-4S-based ISDN BRI cards
+    (Junghanns.NET, beroNet, Digium etc.)
+  * All TDM (FXO/FXS) cards from Digium
+  * Various clones of Digium cards such as those by OpenVox
+  * Xorcom Astribank USB telephony adapter
+  * Voicetronix OpenPCI, OpenLine and OpenSwitch cards
+  * CAPI-compatible ISDN cards
+    (using the add-on package chan-capi)
+  * Tormenta T1/E1 card
+  * QuickNet Internet PhoneJack and LineJack
+ .
+ This is the main package
+ that includes the Asterisk daemon
+ and most channel drivers and applications.
+Commands: aelparse, astcanary, astdb2bdb, astdb2sqlite3, asterisk, asterisk-config-custom, astgenkey, astversion, autosupport, rasterisk, safe_asterisk, smsq
+
+Package: rsim-card
+Architecture: amd64
+Version: 0.1.1+p28-0~av1
+Priority: optional
+Section: comm
+Maintainer: André Valentin <avalentin@marcant.net>
+Installed-Size: 172
+Depends: libc6 (>= 2.38), libpcsclite1 (>= 1.3.0), libusb-1.0-0 (>= 2:1.0.16)
+Recommends: pcscd
+Filename: pool/trixie/main/r/rsim-card/rsim-card_0.1.1+p28-0~av1_amd64.deb
+Size: 72916
+MD5sum: 2e37e7450146c75872e108ddbd769276
+SHA1: 4d3eeb2b5a9ea89d8cdafb0f58d89e8e60952abf
+SHA256: 7f713b660334810528c5b7a4df2f9c8d1a8acd294b8f8ec6915d471e9e6d215b
+SHA512: 98f2d6926102853b1f0486b12d6ef132c2725b855773d9a7216ed73e9370c0bfb6731b40406b8e560724f18350880c765e48ca221f57619a66eff525e607def9
+Homepage: https://github.com/ddimension/wwand-rsim
+Description: SIM card reader helper with a JSON line protocol
+ rsim-card drives a SIM card in a reader and speaks a small JSON line
+ protocol on stdin/stdout (power up, APDU, power down): the card source of
+ wwand-rsim, usable by any program that runs it as a child process, such as
+ an IMS UE on a host without a modem.
+ .
+ Readers: PC/SC (pcsc:), Phoenix/Smartmouse serial readers (phoenix:), the
+ WB Electronics Smartmouse USB (wbsm:, over libusb), a modem's AT channel
+ (at:), a phone's SIM over the Bluetooth SIM Access Profile (bt:) and an
+ osmo-remsim SIM bank (rspro:).
+Commands: rsim-card
+
+Package: sesa-gui
+Architecture: amd64
+Version: 0.2.17
+Priority: optional
+Maintainer: sesa
+Installed-Size: 14895
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sesa
+Filename: pool/trixie/main/s/sesa/sesa-gui_0.2.17_amd64.deb
+Size: 5516196
+MD5sum: 8839f4eb2780f6228fab64211754ab9d
+SHA1: 964fe9c987039ec0a66926b58c2842e66400b436
+SHA256: 7eab0d93b7b19f5c7c43ddf0a72046db9ca462e6e7359b4b0e2f8459856f3c49
+SHA512: ba00e428058901d83d61638957b2fa07ed6e7270b461e5c1c0d1396238ed33713b8ffb6b75373cacc23e41973368ad5b6750e0647fba745e5c188dafbd16f04a
+Description: Approval-based access for AI agents to Vaultwarden items
+ sesa-gui is the desktop front end of sesa: tray icon, approval window and dashboard for the sesad daemon. Requires the sesa and sesad binaries (package sesa).
+
+Package: sesa-gui
+Architecture: amd64
+Version: 0.2.18
+Priority: optional
+Maintainer: sesa
+Installed-Size: 14926
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sesa
+Filename: pool/trixie/main/s/sesa/sesa-gui_0.2.18_amd64.deb
+Size: 5525420
+MD5sum: a9348c6c314f74d55b815b458d750572
+SHA1: 4af527071c7395eceb0dae7b8dc413d85c895cb0
+SHA256: 96dabc00ee5335f19c5f71f096faa2ea45c65cf44a501df8caaf5799a58864f0
+SHA512: 33d2d9edcf56a73b79873e098c1a0f5d2bd5414970408d4bdc3b6ef04c6ddc3240c6b51ff0757b7a80d057953b72f447f461a977d33f38f9b4619ee42246b606
+Description: Approval-based access for AI agents to Vaultwarden items
+ sesa-gui is the desktop front end of sesa: tray icon, approval window and dashboard for the sesad daemon. Requires the sesa and sesad binaries (package sesa).
+
+Package: sesa-gui
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Maintainer: sesa
+Installed-Size: 15049
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sesa
+Filename: pool/trixie/main/s/sesa/sesa-gui_0.3.0_amd64.deb
+Size: 5556680
+MD5sum: 689007bf9d4c610b768b8fea1857bc2d
+SHA1: c89c7b61260e44557d9bbd42cdb9c3d767d3d4b2
+SHA256: 109619b105e4ee9ba26da2620e8302a9c518a23bf35e08c7a4acd94bc3c43379
+SHA512: f14810cd5ae808d5c6dabbe718d61d61c49c8fd3e45180eafc7e78400a3884b649a0f12e5d3d95a8ad1cc8a5fa6616cc2d25c55c528d8bb89b871766b28b3a8d
+Description: Approval-based access for AI agents to Vaultwarden items
+ sesa-gui is the desktop front end of sesa: tray icon, approval window and dashboard for the sesad daemon. Requires the sesa and sesad binaries (package sesa).
+
+Package: sesa
+Architecture: amd64
+Version: 0.2.17
+Priority: optional
+Section: utils
+Maintainer: sesa project <sesa@users.noreply.github.com>
+Installed-Size: 60884
+Recommends: polkitd
+Suggests: sesa-gui
+Filename: pool/trixie/main/s/sesa/sesa_0.2.17_amd64.deb
+Size: 16065048
+MD5sum: a780b898e8015f8f8a05634847a43c4a
+SHA1: a67ee0e008076342160bfa8aa2334f18b01de83d
+SHA256: 7fb835f6fd8827b56e40254b3879ba259d7eec1948c0226605dbb4f7485bfc8a
+SHA512: 53f4bd9da162f4884aa32d4a3b47fc895479cca596aca518ffd078d6a6c05dd1b31f9bb601dfe73b8241d9474b77c1139e37dd81296b3262c1aafbcb9c0e8876
+Homepage: https://github.com/ddimension/sesa
+Description: approval-based secret access for AI agents (CLI and daemon)
+ sesa gives AI agents access to individual Vaultwarden items and fields
+ only after the user approved each access, similar to ssh-agent.
+ .
+ This package installs the command line client sesa, the daemon sesad
+ (statically linked, no dependencies), the credential helpers for docker
+ and git, the polkit policy for quick unlock and a systemd user unit
+ (not enabled). The desktop front end is the separate package sesa-gui;
+ it needs sesa-gui and sesad in the same directory (/usr/bin).
+
+Package: sesa
+Architecture: amd64
+Version: 0.2.18
+Priority: optional
+Section: utils
+Maintainer: sesa project <sesa@users.noreply.github.com>
+Installed-Size: 61192
+Recommends: polkitd
+Suggests: sesa-gui
+Filename: pool/trixie/main/s/sesa/sesa_0.2.18_amd64.deb
+Size: 16202560
+MD5sum: 1fbcbad87677db9e4767a685c728efcf
+SHA1: 0f8a18a7d745bc6e9bbbf5b4a6028faa629884d2
+SHA256: a2458089440f38caa85da55c68ce6d3336512a8bbdb5991b6c7ec0146d3c68e7
+SHA512: b4601da6f7c47cfbad13465d8042c7dbc0e4b4d78ebaece49a99096a5baa5d8b304396c7643d1bc6e428c3f3f21f5b275bc5f91b9dc86bfd3adb129c6ed05197
+Homepage: https://github.com/ddimension/sesa
+Description: approval-based secret access for AI agents (CLI and daemon)
+ sesa gives AI agents access to individual Vaultwarden items and fields
+ only after the user approved each access, similar to ssh-agent.
+ .
+ This package installs the command line client sesa, the daemon sesad
+ (statically linked, no dependencies), the credential helpers for docker
+ and git, the polkit policy for quick unlock and a systemd user unit
+ (not enabled). The desktop front end is the separate package sesa-gui;
+ it needs sesa-gui and sesad in the same directory (/usr/bin).
+
+Package: sesa
+Architecture: amd64
+Version: 0.3.0
+Priority: optional
+Section: utils
+Maintainer: sesa project <sesa@users.noreply.github.com>
+Installed-Size: 62833
+Recommends: polkitd
+Suggests: sesa-gui
+Filename: pool/trixie/main/s/sesa/sesa_0.3.0_amd64.deb
+Size: 16545568
+MD5sum: 3c986dde865d05a1e82374c33d7861c0
+SHA1: 910dfab3c74abb5e92289e4a24c5217db418fba1
+SHA256: 6f62e6095da58972891742bbeebb481abfcecb0dd84481b432614021e4b4361f
+SHA512: 5549b7e4cb02ace52137ddd32667414dd2badbadd99fd856f1c6d5f172f8d2aa375c59f6aa972da395008a89b6a3aab384344511fc929d62f833e13929a58ea5
+Homepage: https://github.com/ddimension/sesa
+Description: approval-based secret access for AI agents (CLI and daemon)
+ sesa gives AI agents access to individual Vaultwarden items and fields
+ only after the user approved each access, similar to ssh-agent.
+ .
+ This package installs the command line client sesa, the daemon sesad
+ (statically linked, no dependencies), the credential helpers for docker
+ and git, the polkit policy for quick unlock and a systemd user unit
+ (not enabled). The desktop front end is the separate package sesa-gui;
+ it needs sesa-gui and sesad in the same directory (/usr/bin).
+
+Package: snapclient
+Architecture: amd64
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Priority: optional
+Section: sound
+Source: snapcast
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Installed-Size: 1939
+Depends: libasound2t64 (>= 1.0.18), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libsoxr0 (>= 0.1.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libvorbis0a (>= 1.1.2), adduser
+Recommends: avahi-daemon
+Filename: pool/trixie/main/s/snapcast/snapclient_0.35.0+git20261219171226.83d8da45-0~av1_amd64.deb
+Size: 611576
+MD5sum: 22fc02e5612254dfe907e7dab66d9500
+SHA1: df63d2a62d9c050593d5c921ce357e97d5587b10
+SHA256: b60201265da75d73cfa8dab763c29ea52fb439a6586822f1fe322ee6af0d95b6
+SHA512: 48d57f1d9f227fc5f13792959dc8a7aeaaf581ff92e9dde1f37f8033cdc38938dcf3bdc6ed37992dad7d452fff371f0043deff35b4d2b824160737b41f3891a7
+Homepage: https://github.com/snapcast/snapcast
+Description: Snapcast client
+ Snapcast is a multiroom client-server audio player, where all clients are
+ time synchronized with the server to play perfectly synced audio. It's not a
+ standalone player, but an extension that turns your existing audio player into
+ a Sonos-like multiroom solution.
+ .
+ This package contains the client which connects to the server and plays the
+ audio.
+
+Package: snapserver
+Architecture: amd64
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Priority: optional
+Section: sound
+Source: snapcast
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Installed-Size: 6434
+Depends: libasound2t64 (>= 1.0.18), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libexpat1 (>= 2.0.1), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libsoxr0 (>= 0.1.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), adduser
+Recommends: avahi-daemon
+Filename: pool/trixie/main/s/snapcast/snapserver_0.35.0+git20261219171226.83d8da45-0~av1_amd64.deb
+Size: 1652728
+MD5sum: d36cebc6e063befa0378859864a8e0e5
+SHA1: 6ef6124d1dbf21f3576aa5bd2fecbcdddf43dbe9
+SHA256: e4bae2fe0d2f9b8983873af0876c9b3953576e6f7c30680a435dc4badbf7b17a
+SHA512: d3b504845c672e90783b26cab4471adbfaff3c074db4ee9c3245f0aba398dadcdedcd5f9d80660afbdb9e6e04d7dc30389fdc4771a593c6338635bd1a7bd7d93
+Homepage: https://github.com/snapcast/snapcast
+Description: Snapcast server
+ Snapcast is a multiroom client-server audio player, where all clients are
+ time synchronized with the server to play perfectly synced audio. It's not a
+ standalone player, but an extension that turns your existing audio player into
+ a Sonos-like multiroom solution.
+ .
+ The server's audio input is a named pipe `/tmp/snapfifo`. All data that is fed
+ into this file will be send to the connected clients. One of the most generic
+ ways to use Snapcast is in conjunction with the music player daemon or Mopidy,
+ which can be configured to use a named pipe as audio output.
+
+Package: tvheadend-dbg
+Architecture: amd64
+Version: 4.3-3244~g9c5271ed9~trixie
+Priority: extra
+Section: debug
+Source: tvheadend
+Maintainer: Tvheadend Project <debian@tvheadend.org>
+Installed-Size: 47228
+Depends: tvheadend (= 4.3-3244~g9c5271ed9~trixie)
+Filename: pool/trixie/main/t/tvheadend/tvheadend-dbg_4.3-3244.g9c5271ed9.trixie_amd64.deb
+Size: 16768634
+MD5sum: 2deb25b6d64fa1dde05dda53d3aa6d4c
+SHA1: 0ed7050db82cef3259cad3b9d44e372ab082bd7b
+SHA256: fe898026d7d876197c72e1f249e82e3f2259cdecf59af6d60dc5a06622714819
+SHA512: c87c878a4e87771752304036581537655ca43a23283d19137c4251edb63484f88329845d300f222e65691654f300ee4cd36049d0a7fef3975d8a8b6d91c2c8ae
+Description: Debug symbols for Tvheadend
+ This package contains the debugging symbols for Tvheadend.
+
+Package: tvheadend-dbg
+Architecture: amd64
+Version: 4.3-3245~g7f1b04c2b~trixie
+Priority: extra
+Section: debug
+Source: tvheadend
+Maintainer: Tvheadend Project <debian@tvheadend.org>
+Installed-Size: 47228
+Depends: tvheadend (= 4.3-3245~g7f1b04c2b~trixie)
+Filename: pool/trixie/main/t/tvheadend/tvheadend-dbg_4.3-3245.g7f1b04c2b.trixie_amd64.deb
+Size: 16768628
+MD5sum: fce1b20267c20fc15f213e494fe05d24
+SHA1: 4f7d9e5d141ef643a8c5032bf030000060579ffc
+SHA256: 08fe503f6987b42d2d8361b4942eda12896a986eb15bd0f73d611e9d27e3e351
+SHA512: 792f1cf9bc7a9de94c52d13900ce4b4919482641523b1b0ca01ca6884b30649f913950c4ae7ffde985e11bc9dd2caa7c6da31a537c4dd3b94d2273574063829b
+Description: Debug symbols for Tvheadend
+ This package contains the debugging symbols for Tvheadend.
+
+Package: tvheadend
+Architecture: amd64
+Version: 4.3-3244~g9c5271ed9~trixie
+Priority: extra
+Section: video
+Maintainer: Tvheadend Project <debian@tvheadend.org>
+Installed-Size: 68596
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libdvbcsa1 (>= 1.1.0), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libsystemd0, liburiparser1 (>= 0.6.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.9.0), zlib1g (>= 1:1.2.0.2), bzip2
+Recommends: xmltv-util, python, python-requests
+Replaces: hts-tvheadend
+Enhances: showtime
+Filename: pool/trixie/main/t/tvheadend/tvheadend_4.3-3244.g9c5271ed9.trixie_amd64.deb
+Size: 19795590
+MD5sum: c4d033f560b7cb647e1ba7f64ae4e327
+SHA1: 4a17145f5c6c0881258ce0161ecf51416784181c
+SHA256: 80e771dc5721e029919c8e627e4f1f3a7d39e290603ae2185d247b41c0a10c47
+SHA512: cea9881d31a706231aa1745eddf13d61542a844a5631ff1a0ee65113bd282c54cd6c686f1c0a5a74f0d54b2c648d37560282c9e0d35541c3f95bb3112719a3e7
+Homepage: https://tvheadend.org
+Description: Tvheadend
+ Tvheadend is a TV streaming server and digital video recorder.
+   - supports a variety of inputs - DVB-S(2)/T(2)/C, ISDB-S/T/C, ATSC-T/C, IPTV, SAT>IP, HDHomeRun
+   - supports a variety of clients - Kodi, VLC, etc.
+
+Package: tvheadend
+Architecture: amd64
+Version: 4.3-3245~g7f1b04c2b~trixie
+Priority: extra
+Section: video
+Maintainer: Tvheadend Project <debian@tvheadend.org>
+Installed-Size: 68596
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libdvbcsa1 (>= 1.1.0), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libsystemd0, liburiparser1 (>= 0.6.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.9.0), zlib1g (>= 1:1.2.0.2), bzip2
+Recommends: xmltv-util, python, python-requests
+Replaces: hts-tvheadend
+Enhances: showtime
+Filename: pool/trixie/main/t/tvheadend/tvheadend_4.3-3245.g7f1b04c2b.trixie_amd64.deb
+Size: 19795496
+MD5sum: a666fc89a314f63e61b54aff1b61182a
+SHA1: 317af8ed9948034aa691b697d9efa01d27904579
+SHA256: 46357c1d49d22eb96c6576831482c756ea71bc613ebd705a0b2008b330dd393a
+SHA512: 9f1c51e9fbbcddbbd2749bd801368b8122793613518412ac93aed240c684bfe19ced057a3a27aee899db9e2d352ffac75a82ef278af7ee7d14cf2819d41668fd
+Homepage: https://tvheadend.org
+Description: Tvheadend
+ Tvheadend is a TV streaming server and digital video recorder.
+   - supports a variety of inputs - DVB-S(2)/T(2)/C, ISDB-S/T/C, ATSC-T/C, IPTV, SAT>IP, HDHomeRun
+   - supports a variety of clients - Kodi, VLC, etc.
+

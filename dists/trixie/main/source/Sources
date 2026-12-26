@@ -1,0 +1,297 @@
+Package: asterisk-ims
+Format: 3.0 (quilt)
+Binary: ims-netd, asterisk-ims, strongswan-ims-plugins
+Architecture: linux-any
+Version: 0.4.1+sw6.0.1.6.deb13u9-0~av1
+Maintainer: André Valentin <avalentin@marcant.net>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), asterisk-dev-pjproject (>= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), cmake, pkgconf, libcurl4-openssl-dev, libjson-c-dev, libssl-dev, openssl, python3, bison, bzip2, dh-apparmor, flex, gperf, libcap-dev, libgcrypt20-dev, libgmp3-dev, libiptc-dev, libkrb5-dev, libldap2-dev, libnm-dev, libpam0g-dev, libsqlite3-dev, libsystemd-dev, libtool, libtss2-dev, libxml2-dev, po-debconf, systemd-dev, tzdata
+Homepage: https://github.com/ddimension/asterisk-ims
+Vcs-Browser: https://github.com/ddimension/asterisk-ims
+Vcs-Git: https://github.com/ddimension/asterisk-ims.git
+Directory: pool/trixie/main/a/asterisk-ims
+Package-List:
+ asterisk-ims deb comm optional arch=linux-any
+ ims-netd deb comm optional arch=linux-any
+ strongswan-ims-plugins deb comm optional arch=linux-any
+Files:
+ f379b40954b39d94c2c94ed5ab423bcd 2008 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.dsc
+ 6bece87b2f36086d17fcfed37f37695b 4323964 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 67f67826258448dfd17782697023b239 156308 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig.tar.xz
+ e78e560954eecb6f0b4cdad9872cd1dc 6864 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha1:
+ 8acf0b53d7f1a46867a972de702902bbff2331f0 2008 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.dsc
+ 3a35d26054e83084724a7e22ef844b051cf2d57c 4323964 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 2e4b350a985290f1f5c0a33b17313b2a307c231b 156308 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig.tar.xz
+ 2b9bfbe6b4c0a70f3ded65197dfe3a58bb2818ae 6864 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha256:
+ 3d1e605f96a7b3899a71cea39907dc5516375279f7775f60bfbc07063253c503 2008 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.dsc
+ 0dad28cb0959b4cd68bf44fc29ea021a1eb50fb4e15aa2d4a14b97faad844e4d 4323964 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ aa25bbcfa15f467164c634960053e05b05cd80d974dab84c3f88edab01244b0a 156308 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig.tar.xz
+ 691399a3fa3d66e2d1f3bf440bac4606fcfde80bb37109e76d51f40ef406b919 6864 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha512:
+ 8a9c5deeb7ac1c3c029e255140f620ef1e1d0145d3dd41a8e6f0070dfd879a327e68957690117f8d7908c79413e9b3d071f0789d48a00bed581a72589af80e93 2008 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.dsc
+ fe40d621374fdd82a1a3304c31d61f71c008e18eb65fde6b31014e7162781dced2864da77267f699da3612a18c7af38466bbf0eb5ca19db4e42d1d445d790ecc 4323964 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 2d43012f6325f9d86e415fbc101ac3f4eee5fc71a1bc8f9351a47fc128c51e8b05568457bbdf1a768b9f9c4bd5845374b841eefc9b21e7113796fa156d594885 156308 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9.orig.tar.xz
+ 268d816a76f4be1fea9566f2bb58fea6e710d52812205af8c3168f96907bbd1684f113a19200a0c8e7b6f7179a8576be833008851a1b8cb0606695b3eb4e6556 6864 asterisk-ims_0.4.1+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+
+Package: asterisk-ims
+Format: 3.0 (quilt)
+Binary: ims-netd, asterisk-ims, strongswan-ims-plugins
+Architecture: linux-any
+Version: 0.4.2+sw6.0.1.6.deb13u9-0~av1
+Maintainer: André Valentin <avalentin@marcant.net>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), asterisk-dev-pjproject (>= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), cmake, pkgconf, libcurl4-openssl-dev, libjson-c-dev, libssl-dev, openssl, python3, bison, bzip2, dh-apparmor, flex, gperf, libcap-dev, libgcrypt20-dev, libgmp3-dev, libiptc-dev, libkrb5-dev, libldap2-dev, libnm-dev, libpam0g-dev, libsqlite3-dev, libsystemd-dev, libtool, libtss2-dev, libxml2-dev, po-debconf, systemd-dev, tzdata
+Homepage: https://github.com/ddimension/asterisk-ims
+Vcs-Browser: https://github.com/ddimension/asterisk-ims
+Vcs-Git: https://github.com/ddimension/asterisk-ims.git
+Directory: pool/trixie/main/a/asterisk-ims
+Package-List:
+ asterisk-ims deb comm optional arch=linux-any
+ ims-netd deb comm optional arch=linux-any
+ strongswan-ims-plugins deb comm optional arch=linux-any
+Files:
+ 032786c17620125e29a015b4054cb579 2008 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.dsc
+ 28ad37739c6362705fb836c1ea5b0260 4323192 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ dedefd55a54c74622309d058534ba81a 173228 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig.tar.xz
+ 37915d56b7438fd8c80c85a34254ab0a 7604 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha1:
+ 7d7ec6f8927be19a99e9d224e714dd2e73fd7fdb 2008 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.dsc
+ 2b7fa582799975afada991b63b17be536e70e8f8 4323192 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 47aab19e4d985d61a91e9de7ec5fdce4311e8ef7 173228 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig.tar.xz
+ b989d75ecd6a1d03eda1d1fbd96f356a641993cf 7604 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha256:
+ 49bea5f19467f34ec7068e434de71b6dff0a162606d7e07856e85eb95580b118 2008 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.dsc
+ d92bd9e66a95a0f123fcd23580dcfa9628e15450126025bfb242bb6b9131a95e 4323192 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ e0c8611b5cdcf1d46fb1659ac746810970880b72d2156c5f7b877447ce521788 173228 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig.tar.xz
+ e5736afcb35f0e946326e3d1cd81d212a392952797251abed51e31f841381fd1 7604 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha512:
+ 39c52327e8bc70d8ecb61b9d46d599c9d013fe681627061c8e145e0dbcbeea4023f59182b5eaf821238c308cde2e3c5ea19cd824d16362a843309cf58c03afe7 2008 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.dsc
+ 218e9a41ef6e224dc4236f96e65e0063f6edf8bd4589ec706656227894a717faf7f68f019c44337b6c6540f35ac4221aa64fa2250cebec07510fcb6cbe8d0c93 4323192 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 2a074dc6b538100fda2c7ed2020b5e2beff571b38b08b23c97b036900b8251097fc284023d976274819fccbf39a113e996f148981b1e33771628432e90532d3e 173228 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9.orig.tar.xz
+ bc5b08d941d9159b89574cf71c79b068c57109e7ab0ca359bf5ca0cb0adab125365bdd8669bf31b538e91b2a1d38f8b697f1902b4a938e06e79cb599ac12da92 7604 asterisk-ims_0.4.2+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+
+Package: asterisk-ims
+Format: 3.0 (quilt)
+Binary: ims-netd, asterisk-ims, strongswan-ims-plugins
+Architecture: linux-any
+Version: 0.4.3+sw6.0.1.6.deb13u9-0~av1
+Maintainer: André Valentin <avalentin@marcant.net>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13), asterisk-dev-pjproject (>= 1:22.12.0+dfsg+~cs6.17.60671434-0~av2), cmake, pkgconf, libcurl4-openssl-dev, libjson-c-dev, libssl-dev, openssl, python3, bison, bzip2, dh-apparmor, flex, gperf, libcap-dev, libgcrypt20-dev, libgmp3-dev, libiptc-dev, libkrb5-dev, libldap2-dev, libnm-dev, libpam0g-dev, libsqlite3-dev, libsystemd-dev, libtool, libtss2-dev, libxml2-dev, po-debconf, systemd-dev, tzdata
+Homepage: https://github.com/ddimension/asterisk-ims
+Vcs-Browser: https://github.com/ddimension/asterisk-ims
+Vcs-Git: https://github.com/ddimension/asterisk-ims.git
+Directory: pool/trixie/main/a/asterisk-ims
+Package-List:
+ asterisk-ims deb comm optional arch=linux-any
+ ims-netd deb comm optional arch=linux-any
+ strongswan-ims-plugins deb comm optional arch=linux-any
+Files:
+ 4fdef6a3f2478bd273caf8fc91d39684 2008 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.dsc
+ 03df12ead84b1e459abb51133a42fccb 4420256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 40a6857133fe6980d3962736533ccde2 173256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig.tar.xz
+ e1812f07322ccd1110b4436bae5d26cc 7688 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha1:
+ cf203fbb63351d087b85ea58c794acce630ad118 2008 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.dsc
+ 87959a871330b2abd250653522e159c4f8d1e989 4420256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 8776286f5c617a68417f7f3691881ec13ad72c99 173256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig.tar.xz
+ 647439917e12315179abf56eca991f6faed47c61 7688 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha256:
+ dd08280e404387dfa43cb2112122b169a5e678fb2781de3b9c9d1c44388a2e3b 2008 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.dsc
+ 5a9e5caeb143cbf37d529747ffd0a576a5100f0cd3522f789a03e723d0c29a1f 4420256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 960ef94a828f2aa07a1236b53bc50eb93d507d301be365b0a072c1849e5620c8 173256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig.tar.xz
+ d2dbca76fd90832ac3aacdc90d0926bca844e9075d832f2b0e28ef7e7c5e3305 7688 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+Checksums-Sha512:
+ 7d16c34588547f5a67f1ca6e03edb8f97ee43422752615a67c0ad3ad0dbc748c965f11026a70aa8fbd20bdbb51793e556e2c14e44d73613fe89523a71cb2dc61 2008 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.dsc
+ cf6f1e3ad9bdf09bbb9112d1ca9a389846e07825d495f303054970e73b872dfc75aa0e5d5a4b64cc0af929b7b8164e0645f60d4d18a92c3845cd30992975f1d9 4420256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig-swsrc.tar.xz
+ 110b85a7b7c439be69fa4d28c0580a68ef84a4e123e21c6d43f580797f72b6ec26d90098afed302d6ad0425e9bbda3703304996d5134d83f5d1c2c23e71ece9b 173256 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9.orig.tar.xz
+ 84fbd456ff011d4e8c1009eab8beb6d4011a6d09aa8b933f93ebc734f873c92c4557ea109a00b4bb2682e8381ab036f27dff663c9ef020c2e01afeb6c80e0948 7688 asterisk-ims_0.4.3+sw6.0.1.6.deb13u9-0~av1.debian.tar.xz
+
+Package: asterisk
+Format: 3.0 (quilt)
+Binary: asterisk, asterisk-modules, asterisk-dahdi, asterisk-ooh323, asterisk-mp3, asterisk-mysql, asterisk-mobile, asterisk-tests, asterisk-doc, asterisk-dev, asterisk-config
+Architecture: any all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14), autoconf, automake, binutils-dev, cmark-gfm <!nodoc>, dahdi-source, default-libmysqlclient-dev, freetds-dev, libavcodec-dev, libavdevice-dev, libbluetooth-dev [linux-any], libcap-dev [linux-any], libcodec2-dev, libcrypt-dev, libcurl4-openssl-dev, libedit-dev, libfftw3-dev, libgmime-3.0-dev, libgsm1-dev, libical-dev, libiksemel-dev, libjack-dev, libjansson-dev, libjwt-dev, libldap-dev, liblua5.1-dev, libncurses-dev, libneon27-dev, libnewt-dev, libogg-dev, libopencore-amrnb-dev, libopencore-amrwb-dev, libopenr2-dev [linux-any], libopus-dev, libopusenc-dev, libopusfile-dev, libpopt-dev, libpq-dev, libpri-dev, libradcli-dev, libreadline-dev, libresample1-dev, libsdl-image1.2-dev, libsndfile1-dev, libsnmp-dev, libspandsp-dev, libspeex-dev, libspeexdsp-dev, libsqlite3-dev, libsrtp2-dev, libss7-dev, libssl-dev, libswscale-dev, libsystemd-dev [linux-any], libtonezone-dev [linux-any], libunbound-dev, liburiparser-dev, libvo-amrwbenc-dev, libvorbis-dev, libxml2-dev, libxslt1-dev, perl <!nodoc>, portaudio19-dev, systemd-dev, unixodbc-dev, uuid-dev, zlib1g-dev
+Testsuite: autopkgtest
+Testsuite-Triggers: asterisk-core-sounds-en-gsm, grep, libxml2-utils
+Homepage: https://www.asterisk.org/
+Vcs-Browser: https://github.com/ddimension/debian_repository/tree/main/asterisk
+Vcs-Git: https://github.com/ddimension/debian_repository.git [asterisk]
+Directory: pool/trixie/main/a/asterisk
+Package-List:
+ asterisk deb comm optional arch=any
+ asterisk-config deb comm optional arch=all
+ asterisk-dahdi deb comm optional arch=linux-any
+ asterisk-dev deb devel optional arch=all
+ asterisk-doc deb doc optional arch=all
+ asterisk-mobile deb comm optional arch=linux-any
+ asterisk-modules deb libs optional arch=any
+ asterisk-mp3 deb comm optional arch=any
+ asterisk-mysql deb comm optional arch=any
+ asterisk-ooh323 deb comm optional arch=any
+ asterisk-tests deb comm optional arch=linux-any
+Files:
+ 49b24d16b0db57bb23e7d31308debca3 4370 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.dsc
+ fdccb2ab4cc1291b171ab4bff308252b 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ 5bdeadbbd8e5b6cc2f65a846e6859b7e 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 9d9968f788e7837d3f4a23f4a3ceb830 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ 026048b13543550c10daf9b1dbda2e4a 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 880cc37d4e1ad6117848b91504c635e6 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ c9443d77692fca0fe37ae1710af13f74 147936 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.debian.tar.xz
+Checksums-Sha1:
+ 7bd666d070b441e18d34e731a7ed2c7592ff7240 4370 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.dsc
+ fab723ada342f11d062f1d17e0cbbe05ce67b3b8 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ 3d0a0b6cd89a39935fd096e2ef6e79ba8302c8eb 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 793b7a53dfb62a56e0ac144016830a9b52e9fe75 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ 844df60c187c5d5f33f9de3f07036df4d8790e59 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 86a092c1ed676ca14bc170bd2f7a27ac1a99ca36 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ 4b8f3ba2ec2c9ceccd1e5fa0c9280ef4af029fa4 147936 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.debian.tar.xz
+Checksums-Sha256:
+ 255e8909349f87cae75255792c80cfbec844a491a318e3a7759c2d03608d5dea 4370 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.dsc
+ 33cdfabac457e18580c63bb4707e16a991ea3d772229d0dd37e134f494d8d70f 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ a5316a4cf442be734e050d6fcd28ee23d7057d0cc546413aa75872b84e979f21 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 6bc226a2fd01f10fb6155e23be637ed212fea11be0bab2b6c16f8e47dcbc3e9b 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ ea36149e75bbd78b544ec61ea72da5410a4d29c139c4027851f8b7d2127fb244 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 367f516fe7695eca13908d9cae6eeb014420a4ffd69110ee0cdca7e3c999df1c 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ 7c355b63d2447bc4ba56c560bcaaf227ed857b6e4fe4953b376be5a6907f1a09 147936 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.debian.tar.xz
+Checksums-Sha512:
+ 0517538290c032387c35e72977ba1ad0d29aeec0b51357b673c9d0b8eff6736bfa3fcaaa8614e8592e61d44ae8f514b4f93d7f1d19d156617de9d560e5ccf37b 4370 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.dsc
+ 50c53d9496ed9b567703735ca79f77f454cb50a2858fdd200cca161257c829ce7c6d249c0b9a8ee98626abd4af72d94bab3a60514b54ab2eb7b68bb6e1b4c325 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ 0a520abef3897e57a7a0456a42e9036145e974bff41ae2c41f9b971dba30bf496608b6fd891e1ac6d8e889204aeb4bc96ba514407aa1cc2d47af9eef85cd16a3 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 42fa01187ac7146b1d70667526bb54e39a9bee354e1a3073d3de2637acc569b240625701a521c8288f2ff6abcc61c7d335ff524a080d723edbc09fc73184e07c 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ 588699362db575da417fc5974bd393bc97376793aeda10379c33d7133214178e860a619e6255bdcca5b47165630e36de35c5705d41d4cdc0ab5054a1756a40a3 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 993537d680640976332ca94a888be6ca725ecd513690d807518f58d35e295917a8b56c665238806bf22ab809be8991682fb225e94bae1e082997fee5b641b645 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ a092066c739f05b36956dcd5ac57d00f235a3da26452f8b255f2cdae8c23fd2479a0d571d1a11d2ea347b3dd6c73776c9578824cadc34f9dec9f8517fa879776 147936 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av1.debian.tar.xz
+
+Package: asterisk
+Format: 3.0 (quilt)
+Binary: asterisk, asterisk-modules, asterisk-dahdi, asterisk-ooh323, asterisk-mp3, asterisk-mysql, asterisk-mobile, asterisk-tests, asterisk-doc, asterisk-dev, asterisk-dev-pjproject, asterisk-config
+Architecture: any all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 14), autoconf, automake, binutils-dev, cmark-gfm <!nodoc>, dahdi-source, default-libmysqlclient-dev, freetds-dev, libavcodec-dev, libavdevice-dev, libbluetooth-dev [linux-any], libcap-dev [linux-any], libcodec2-dev, libcrypt-dev, libcurl4-openssl-dev, libedit-dev, libfftw3-dev, libgmime-3.0-dev, libgsm1-dev, libical-dev, libiksemel-dev, libjack-dev, libjansson-dev, libjwt-dev, libldap-dev, liblua5.1-dev, libncurses-dev, libneon27-dev, libnewt-dev, libogg-dev, libopencore-amrnb-dev, libopencore-amrwb-dev, libopenr2-dev [linux-any], libopus-dev, libopusenc-dev, libopusfile-dev, libpopt-dev, libpq-dev, libpri-dev, libradcli-dev, libreadline-dev, libresample1-dev, libsdl-image1.2-dev, libsndfile1-dev, libsnmp-dev, libspandsp-dev, libspeex-dev, libspeexdsp-dev, libsqlite3-dev, libsrtp2-dev, libss7-dev, libssl-dev, libswscale-dev, libsystemd-dev [linux-any], libtonezone-dev [linux-any], libunbound-dev, liburiparser-dev, libvo-amrwbenc-dev, libvorbis-dev, libxml2-dev, libxslt1-dev, perl <!nodoc>, portaudio19-dev, systemd-dev, unixodbc-dev, uuid-dev, zlib1g-dev
+Testsuite: autopkgtest
+Testsuite-Triggers: asterisk-core-sounds-en-gsm, grep, libxml2-utils
+Homepage: https://www.asterisk.org/
+Vcs-Browser: https://github.com/ddimension/asterisk-debian
+Vcs-Git: https://github.com/ddimension/asterisk-debian.git
+Directory: pool/trixie/main/a/asterisk
+Package-List:
+ asterisk deb comm optional arch=any
+ asterisk-config deb comm optional arch=all
+ asterisk-dahdi deb comm optional arch=linux-any
+ asterisk-dev deb devel optional arch=all
+ asterisk-dev-pjproject deb devel optional arch=any
+ asterisk-doc deb doc optional arch=all
+ asterisk-mobile deb comm optional arch=linux-any
+ asterisk-modules deb libs optional arch=any
+ asterisk-mp3 deb comm optional arch=any
+ asterisk-mysql deb comm optional arch=any
+ asterisk-ooh323 deb comm optional arch=any
+ asterisk-tests deb comm optional arch=linux-any
+Files:
+ e1a53718b3bde014b54943558823e36f 4412 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.dsc
+ fdccb2ab4cc1291b171ab4bff308252b 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ 5bdeadbbd8e5b6cc2f65a846e6859b7e 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 9d9968f788e7837d3f4a23f4a3ceb830 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ 026048b13543550c10daf9b1dbda2e4a 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 880cc37d4e1ad6117848b91504c635e6 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ 20da3959f812124d470f10bd79bb29c6 149896 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.debian.tar.xz
+Checksums-Sha1:
+ 89ee785d898884da2a43d002ff42ddab250ebb73 4412 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.dsc
+ fab723ada342f11d062f1d17e0cbbe05ce67b3b8 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ 3d0a0b6cd89a39935fd096e2ef6e79ba8302c8eb 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 793b7a53dfb62a56e0ac144016830a9b52e9fe75 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ 844df60c187c5d5f33f9de3f07036df4d8790e59 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 86a092c1ed676ca14bc170bd2f7a27ac1a99ca36 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ 62c434272261ab0b7e2c692df6b16924e2fbe561 149896 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.debian.tar.xz
+Checksums-Sha256:
+ 957cee6d6f5480f411897d55ed890b4dca6d226ed8a2ed4f6f14d9fb2848fb15 4412 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.dsc
+ 33cdfabac457e18580c63bb4707e16a991ea3d772229d0dd37e134f494d8d70f 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ a5316a4cf442be734e050d6fcd28ee23d7057d0cc546413aa75872b84e979f21 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 6bc226a2fd01f10fb6155e23be637ed212fea11be0bab2b6c16f8e47dcbc3e9b 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ ea36149e75bbd78b544ec61ea72da5410a4d29c139c4027851f8b7d2127fb244 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 367f516fe7695eca13908d9cae6eeb014420a4ffd69110ee0cdca7e3c999df1c 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ 994290a4375ddfb5efd3bc64a7faf31270d78185930c684500a1ceb9c9c6b855 149896 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.debian.tar.xz
+Checksums-Sha512:
+ 884e3f38d819b38e813de0cd94fdf41d3c153fcfc8592b194113133e0472625884f38867e949915662168badc4a785455af28e7d25966200b9fc69b57cf9c798 4412 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.dsc
+ 50c53d9496ed9b567703735ca79f77f454cb50a2858fdd200cca161257c829ce7c6d249c0b9a8ee98626abd4af72d94bab3a60514b54ab2eb7b68bb6e1b4c325 11276 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xamr.tar.xz
+ 0a520abef3897e57a7a0456a42e9036145e974bff41ae2c41f9b971dba30bf496608b6fd891e1ac6d8e889204aeb4bc96ba514407aa1cc2d47af9eef85cd16a3 22024 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xmp3.tar.xz
+ 42fa01187ac7146b1d70667526bb54e39a9bee354e1a3073d3de2637acc569b240625701a521c8288f2ff6abcc61c7d335ff524a080d723edbc09fc73184e07c 22556 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xopus.tar.xz
+ 588699362db575da417fc5974bd393bc97376793aeda10379c33d7133214178e860a619e6255bdcca5b47165630e36de35c5705d41d4cdc0ab5054a1756a40a3 6774920 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig-Xpjproject.tar.xz
+ 993537d680640976332ca94a888be6ca725ecd513690d807518f58d35e295917a8b56c665238806bf22ab809be8991682fb225e94bae1e082997fee5b641b645 6278092 asterisk_22.12.0+dfsg+~cs6.17.60671434.orig.tar.xz
+ 55f98198032ad4e78d3aac45b7dfcecbb78edabe4540da4a449cb84565e6f640a54cea6c8bfee0570959ef3948a4c96074ee1f72f1935356a13fd0ef8a90262a 149896 asterisk_22.12.0+dfsg+~cs6.17.60671434-0~av2.debian.tar.xz
+
+Package: rsim-card
+Format: 3.0 (quilt)
+Binary: rsim-card
+Architecture: any
+Version: 0.1.1+p28-0~av1
+Maintainer: André Valentin <avalentin@marcant.net>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 14), cmake, pkgconf, libpcsclite-dev, libusb-1.0-0-dev, python3
+Homepage: https://github.com/ddimension/wwand-rsim
+Vcs-Browser: https://github.com/ddimension/wwand-rsim
+Vcs-Git: https://github.com/ddimension/wwand-rsim.git
+Directory: pool/trixie/main/r/rsim-card
+Package-List:
+ rsim-card deb comm optional arch=any
+Files:
+ 324645b697e05a2cb07d46e6ba0bf595 1066 rsim-card_0.1.1+p28-0~av1.dsc
+ b0792bfd634367002cc6f7688ea09669 1099160 rsim-card_0.1.1+p28.orig.tar.xz
+ 789ade23cb3fd289bdb62ff6ad13c041 1744 rsim-card_0.1.1+p28-0~av1.debian.tar.xz
+Checksums-Sha1:
+ f9cdf57011d73b23e30ef8782e4b8cd2fca52bc3 1066 rsim-card_0.1.1+p28-0~av1.dsc
+ e9ddab154399f4f8928515a40ff949f34a7b048a 1099160 rsim-card_0.1.1+p28.orig.tar.xz
+ ed9c0011b38c6108c0fb4a5cab0f2cec8b058438 1744 rsim-card_0.1.1+p28-0~av1.debian.tar.xz
+Checksums-Sha256:
+ ed031f530134939b9d9886ff3b7d9a29d230098c58f8a52e362fb0bfa0236765 1066 rsim-card_0.1.1+p28-0~av1.dsc
+ 3eff98cb5e16d5fce40c20179e152349dccd71817401a3add90871dcd8a90aed 1099160 rsim-card_0.1.1+p28.orig.tar.xz
+ fde4a111c65f1dbb8bb49cf73d5cf44f9085d4392dbb4e767efb1b4447e912f4 1744 rsim-card_0.1.1+p28-0~av1.debian.tar.xz
+Checksums-Sha512:
+ 26e125935f56f2bfcbc011175e2949f016037cc1fd34a5226666a4cba5e039b5bcdcd8f813d5dff1192a5187b26754390b98c8ea330a6842d0ea94730caf3737 1066 rsim-card_0.1.1+p28-0~av1.dsc
+ 9ae71aeff9dd051b56fa68ca1ca9cd195242294f94fe3deaf2a48306c6ab9c7f938b14457471e58996861e7dc1e801ea723e045c8811ff8d72b9668f6389b341 1099160 rsim-card_0.1.1+p28.orig.tar.xz
+ d565129c303d41bb49eb3578eee5161bb7dd84dc765a167488c169566646372818b8ed5017c075e12cd16110dfb0f44974d7518bf5fb7ecf8abb76f2db4e34bf 1744 rsim-card_0.1.1+p28-0~av1.debian.tar.xz
+
+Package: snapcast
+Format: 3.0 (quilt)
+Binary: snapclient, snapserver
+Architecture: any
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Standards-Version: 4.1.4
+Build-Depends: debhelper (>= 10~), cmake, pkgconf, libboost-dev, libexpat1-dev, libasound2-dev, libpulse-dev, libvorbis-dev, libflac-dev, libopus-dev, libavahi-client-dev, libasio-dev, libsoxr-dev, libssl-dev
+Homepage: https://github.com/snapcast/snapcast
+Directory: pool/trixie/main/s/snapcast
+Package-List:
+ snapclient deb sound optional arch=any
+ snapserver deb sound optional arch=any
+Files:
+ 31947a9ceb1cba3dfcfc9c771afbe391 1636 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.dsc
+ a497d7030b57e65f1b18d29f9734d458 483796 snapcast_0.35.0+git20261219171226.83d8da45.orig-snapweb.tar.gz
+ 24aaf6f642628fc5d952e6c01bfbe25c 1437448 snapcast_0.35.0+git20261219171226.83d8da45.orig.tar.gz
+ 820c93a09bc73e8db5aa0637d8cbea68 5724 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.debian.tar.xz
+Checksums-Sha1:
+ fe33bc639b51e97ab7b05a506b840731ec46b10c 1636 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.dsc
+ 2e7c2562280a1197c0c83589ec24aecaed9895f7 483796 snapcast_0.35.0+git20261219171226.83d8da45.orig-snapweb.tar.gz
+ 1623a9bc5e1e65812daf8b8b398bc6d62450ba26 1437448 snapcast_0.35.0+git20261219171226.83d8da45.orig.tar.gz
+ a8c77716f18cf5ea96085ae27196fa700f187827 5724 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.debian.tar.xz
+Checksums-Sha256:
+ b5de6e3706900de29538a21010d4de6575d65ee9dce14bf7bd1cf2ed2addf488 1636 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.dsc
+ da8a195101047998384ac8de804e0fc1e6359134eb4bee52972387d2286a227c 483796 snapcast_0.35.0+git20261219171226.83d8da45.orig-snapweb.tar.gz
+ 680fd5296691735104ef434f14a4827c39b2fda4a247775138fc93d1690ff757 1437448 snapcast_0.35.0+git20261219171226.83d8da45.orig.tar.gz
+ d0cb4435a8b0e0dece3c8caa94c43098ad8542f89b988cbe7d54f0ea25d5a253 5724 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.debian.tar.xz
+Checksums-Sha512:
+ 4b29014899a118a5ab72e7cc48d15d06638dd39e951b683e552c91409fffb39a203a029848b055f52f5158127c14d5f4a76829cb7d77aba1d762ce5145f41a76 1636 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.dsc
+ 04906f2d3eefc6777ac175ce86ffe76171f367593dc6d077e57facce8a0ac1e839a812aae64027dd796a1c8692232b43d378c52dc74035854b2fe1b01b1561e6 483796 snapcast_0.35.0+git20261219171226.83d8da45.orig-snapweb.tar.gz
+ 5bda09dd05a4c2f0bf0e029112bd50964369fd6b1589981af1ca40dddb53f61fb329ed4f49c417e5cff136688d45474b698754b69a329920572d968f816a1e31 1437448 snapcast_0.35.0+git20261219171226.83d8da45.orig.tar.gz
+ 0f4ee48adc7e59b2c043a55005d21eee12a45a9fa40a44b92a251cad504332554a300a2589f60f632e2b2cc15b4aa983aea95e7574ddd0b00fb40a90f402d06e 5724 snapcast_0.35.0+git20261219171226.83d8da45-0~av1.debian.tar.xz
+

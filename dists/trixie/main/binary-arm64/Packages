@@ -1,0 +1,235 @@
+Package: amtctl
+Architecture: arm64
+Version: 0.1.1
+Priority: optional
+Section: admin
+Maintainer: ddimension <ddimension@users.noreply.github.com>
+Installed-Size: 5820
+Filename: pool/trixie/main/a/amtctl/amtctl_0.1.1_arm64.deb
+Size: 1788396
+MD5sum: 8ba3d8f9521ffe9a2efc968dcd5be993
+SHA1: 7b03e5b889bd3d07a54269a2a4b1552b99b7ead3
+SHA256: c39bfae67aaa721e7cff8f781fb350d1b759c5b995883e20e5225708105697cd
+SHA512: c9e1c82281fbb60c41ec28dd92306dfccb115e28806ef7f299c183d1cdffea9f2207ac3cea43baadf9fb0860dcccb8e6bd8a596390696be0886db99a7fab02bb
+Homepage: https://github.com/ddimension/intel-amt
+Description: ipmitool-style command line client for Intel AMT
+ amtctl talks to Intel AMT locally through /dev/mei0 (AMTHI and WS-MAN over
+ LME, no LMS needed) or over the network (WS-MAN on 16992/16993): power and
+ boot control, Serial-over-LAN, IDE-R/USB-R, KVM proxy for VNC viewers,
+ network settings, event log, users and clock sync.
+ .
+ Static binary. The timer amt-time-sync.timer (keeps the AMT clock in sync
+ with the host) is installed but not enabled.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 265456
+MD5sum: 640d460e2848d1f4c5d8d071162ad49e
+SHA1: c9dd10da4ecbb15fe66f4dc5f710d9962c0926d3
+SHA256: c62ed337707488f8f0561ff102b08116a6753381ea1a866a79268f5d1ed16c1d
+SHA512: 0740bc30806cd522d234423b0770ce3ea192354a550428963d1964ad6a3f55bed3986675f67124075f72b6e816e94b75b456c65c839a12697eea30e23d547d6b
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 265492
+MD5sum: 910dd18eb0de94092b0113fe01e01cff
+SHA1: e368cb6a9b5ae38f5ecf6a88209c51355e591b8b
+SHA256: b115fd3cc9991e6eea24b6ae2d03943b8613f03830e525178926af828ca4b853
+SHA512: 7b571cc2c3b91b98920a755e9ff04192f1309e350302ffa3790c9377882985a0ea1eb2668ef7f6f77af63613c6e07e49511de3662d925743e6eaf88a98b445b1
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 576084
+MD5sum: d289b8c5bcb777f82d1ad2b6b6ec1eb8
+SHA1: 2e2e005e2d02413271b24e1ab585109d7ed882f7
+SHA256: abafca116437025c269712a2738971d51bb619f3e57263e7f8ca202383e38d51
+SHA512: 9eec17dd695ca8a4207b92e3d2932d2db3af8f1b183bfd0c30a1000b0b67dbd90e32814809b94f2cdb368b1a1e51b46eb925e249230e0e3bded1bbe644d3984e
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 576108
+MD5sum: e37f2d2d4a6c6b4a6250f3e6914477dc
+SHA1: 1ec2dfb054c1bbcc2615ed8b9f543aa78150d7e4
+SHA256: 2a69deab7c2fffde541d890e84c463daddb95f1dd46a693669efe7bd43a047d7
+SHA512: 8e9cab5f723ca36b91a258ff8224be1bef673ca16c050e451734634a0ef8df9beebd02be54cf2135e4b5d363ab60ba78da13f713afeca2d80e00767737ff8411
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 741800
+MD5sum: 2bf086aa48ba229f8ddc3db7f880142d
+SHA1: 8a338412f10b15b9465fc83f8d3b857ce8882c37
+SHA256: f8602ac60fd1b3cbdf5ec70c1d4fe9adf09228ac7e802b44edaf87221abced7f
+SHA512: 656343fa96912c0d8eee546aca71db0d97461a7d5d0c00a94585faff88b92bb4fbf63c35db13e29cde00be92bf8bd2ce8b253950a012df5855ef8d1d75c32cd8
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 741952
+MD5sum: ca8679f56b5517a53e23c0d2281ec12f
+SHA1: 3ebd1acb6fab7a0a67069e880908a9c04ad097c9
+SHA256: 887d1e52f0a55f10eece4e453ded2eee48fd0afe217e63473dcc923382c0f242
+SHA512: bb353e8e5b73059485aed6f51e79a6fac6a409d0c35c304c1e4bb68f52f7e82af7f1dfaf0517202e7451b3ce60e1cd4dddc2fdfe087e657862bfc25edf243c89
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: snapclient
+Architecture: arm64
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Priority: optional
+Section: sound
+Source: snapcast
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Installed-Size: 1787
+Depends: libasound2t64 (>= 1.0.18), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libsoxr0 (>= 0.1.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libvorbis0a (>= 1.1.2), adduser
+Recommends: avahi-daemon
+Filename: pool/trixie/main/s/snapcast/snapclient_0.35.0+git20261219171226.83d8da45-0~av1_arm64.deb
+Size: 538776
+MD5sum: 3b33d2e47620ab02697e286eed5d8409
+SHA1: a2d16ecbd54df20082a9c42355c4cd3ced500d02
+SHA256: a6680425474a72add85dc8529917b0deaa99a97bd5587ae04ae9b5547b3684d0
+SHA512: 76f4e7cbc0638c9f05e2f2057809390bfd009bad245b5155b597e375943383097ea6f715a80efb4cb492b22b61516f46ae8691f6477885150f51d34e8f9e9720
+Homepage: https://github.com/snapcast/snapcast
+Description: Snapcast client
+ Snapcast is a multiroom client-server audio player, where all clients are
+ time synchronized with the server to play perfectly synced audio. It's not a
+ standalone player, but an extension that turns your existing audio player into
+ a Sonos-like multiroom solution.
+ .
+ This package contains the client which connects to the server and plays the
+ audio.
+
+Package: snapserver
+Architecture: arm64
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Priority: optional
+Section: sound
+Source: snapcast
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Installed-Size: 5970
+Depends: libasound2t64 (>= 1.0.18), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libexpat1 (>= 2.0.1), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libsoxr0 (>= 0.1.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), adduser
+Recommends: avahi-daemon
+Filename: pool/trixie/main/s/snapcast/snapserver_0.35.0+git20261219171226.83d8da45-0~av1_arm64.deb
+Size: 1489612
+MD5sum: 6088ca4bcd9da0881eb772b09eb638f3
+SHA1: ecd1c8b8552ae77c95b812048ff5b2c9b8c9e98d
+SHA256: 5d79417d611fa169185aa5502b35d1d707769b8f563480953e005376db5f2ba2
+SHA512: 6cb69b8e05f7d21f0cafedca01ef3f4010701f62fc9af6d3aa2d8591edbe7c28fecac27ad3d2aeb0987502840abb571cc68160a6315deef66f5a780ce2d19966
+Homepage: https://github.com/snapcast/snapcast
+Description: Snapcast server
+ Snapcast is a multiroom client-server audio player, where all clients are
+ time synchronized with the server to play perfectly synced audio. It's not a
+ standalone player, but an extension that turns your existing audio player into
+ a Sonos-like multiroom solution.
+ .
+ The server's audio input is a named pipe `/tmp/snapfifo`. All data that is fed
+ into this file will be send to the connected clients. One of the most generic
+ ways to use Snapcast is in conjunction with the music player daemon or Mopidy,
+ which can be configured to use a named pipe as audio output.
+
