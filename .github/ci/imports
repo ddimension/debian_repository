@@ -8,3 +8,4 @@ ddimension/wwand-rsim  trixie  rsim-card  bundle
 ddimension/intel-amt   trixie  amtctl
 ddimension/asterisk-ims  trixie  asterisk-ims  bundle
 ddimension/snapcast    trixie  snapcast   bundle
+ddimension/honeypot-autoban  trixie  honeypot-autoban  bundle
