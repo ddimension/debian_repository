@@ -1,0 +1,5 @@
+# Versions taken out of the pool although $KEEP would still hold them, e.g.
+# for a security hole. Applied by apt-retention.py on every publish; to apply a
+# new line at once: gh workflow run import.yml -f republish=true
+# source package    dist    version
+honeypot-autoban    trixie  1.0.0-0~av1

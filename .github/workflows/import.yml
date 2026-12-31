@@ -10,6 +10,10 @@ on:
         description: "Only this owner/repo from .github/ci/imports (empty: all)"
         required: false
         default: ""
+      republish:
+        description: "Publish even without new packages (applies .github/ci/withdrawn)"
+        type: boolean
+        default: false
   # every source repository triggers this itself after a release (its secret
   # holds a token with Contents: write here); no schedule, so a repository
   # without that token is published only by hand
@@ -36,10 +40,11 @@ jobs:
           ONLY: ${{ inputs.repo || github.event.client_payload.repo }}
         run: .github/ci/import-release.sh artifacts "$ONLY"
       - name: Publish APT repository
-        if: steps.fetch.outputs.publish == 'true'
+        if: steps.fetch.outputs.publish == 'true' || inputs.republish
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+          REPUBLISH: ${{ inputs.republish }}
         run: |
           sudo apt-get install -y --no-install-recommends apt-utils >/dev/null
           .github/ci/publish-pages.sh artifacts

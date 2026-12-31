@@ -88,6 +88,10 @@ branch is a single orphan commit; pushes are compare-and-swap
 (`--force-with-lease`) with retries, so parallel publishes cannot overwrite
 each other. Other packages stay untouched when one is published.
 
+A version that must go before that (e.g. a security hole) gets a line in
+[`.github/ci/withdrawn`](.github/ci/withdrawn); then run `import.yml` with
+`republish`.
+
 Limits to keep in mind: GitHub Pages sites up to 1 GB, files up to 100 MB.
 Asterisk is about 45 MB per version including debug symbols.
 

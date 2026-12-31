@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Keep the newest N versions per source package in an APT pool.
 
-    apt-retention.py <pool> <N>
+    apt-retention.py <pool> <N> [<withdrawn>]
 
 pool/<dist>/<comp>/<prefix>/<source>/ holds name_version_arch.deb,
 name_version.dsc, name_version.debian.tar.*, name_upstream.orig*.tar.*.
 The versions of a source dir are those of its .dsc files (or, without one,
 of its .debs). Everything of an older version goes; an orig tarball stays as
 long as a kept version uses that upstream version. The debug component
-follows the versions kept in main.
+follows the versions kept in main. Versions listed in the file <withdrawn>
+("<source> <dist> <version>" per line) are never kept.
 """
 import os, re, subprocess, sys
 from functools import cmp_to_key
@@ -23,20 +24,25 @@ def file_version(fn):
     m = re.match(r"^[^_]+_([^_]+?)(?:_[^_]+)?\.(?:deb|ddeb|dsc|debian\.tar\.\w+|diff\.gz|tar\.\w+)$", fn)
     return m.group(1) if m else None
 
-def keep_set(d, n):
+def keep_set(d, n, gone):
     files = os.listdir(d)
     vers = {file_version(f) for f in files if f.endswith(".dsc")} or \
            {file_version(f) for f in files if f.endswith((".deb", ".ddeb"))}
-    vers.discard(None)
+    vers -= gone | {None}
     return sorted(vers, key=cmp_to_key(vcmp))[-n:]
 
 pool, n = sys.argv[1], int(sys.argv[2])
+withdrawn = set()
+if len(sys.argv) > 3:
+    for line in open(sys.argv[3]):
+        if line.split("#")[0].strip():
+            withdrawn.add(tuple(line.split("#")[0].split()))
 for dist in sorted(os.listdir(pool)):
     for prefix_dir in [os.path.join(pool, dist, "main", p) for p in os.listdir(os.path.join(pool, dist, "main"))] \
             if os.path.isdir(os.path.join(pool, dist, "main")) else []:
         for src in os.listdir(prefix_dir):
             main_dir = os.path.join(prefix_dir, src)
-            kept = keep_set(main_dir, n)
+            kept = keep_set(main_dir, n, {v for s, t, v in withdrawn if (s, t) == (src, dist)})
             # versions without epoch, as they appear in file names
             kept_fn = {v.split(":", 1)[-1] for v in kept}
             kept_up = {upstream(v) for v in kept_fn}

@@ -5,7 +5,8 @@
 #
 # <artifacts-dir> holds one directory per build, named <package>__<dist>, with
 # the .deb/.dsc/tarballs of that build. They are added to the pool, older
-# versions beyond $KEEP per source package are removed, and the indexes of
+# versions beyond $KEEP per source package and those in .github/ci/withdrawn
+# are removed, and the indexes of
 # every dist in the pool are rebuilt and signed. Packages not in this run stay
 # as they are, so building one package never touches the others.
 #
@@ -18,6 +19,7 @@
 #
 # Env: APT_SIGNING_KEY  armored private key without passphrase (required)
 #      KEEP             versions kept per source package and dist (default 3)
+#      REPUBLISH=true   run without new .debs (to apply .github/ci/withdrawn)
 #      GH_TOKEN, GITHUB_REPOSITORY, GITHUB_SHA, GITHUB_RUN_ID
 #      PAGES_REMOTE / PAGES_BRANCH  override the target (tests)
 #      PAGES_SITE_URL   address shown on the index page
@@ -26,7 +28,7 @@
 # are a compare-and-swap (--force-with-lease); a run that loses re-reads the
 # branch and applies its change again.
 set -euo pipefail
-ART=$(realpath "$1")
+ART=$(realpath -m "$1")
 KEEP=${KEEP:-3}
 BRANCH=${PAGES_BRANCH:-gh-pages}
 REPO=${GITHUB_REPOSITORY:-ddimension/debian_repository}
@@ -34,7 +36,7 @@ REMOTE=${PAGES_REMOTE:-https://x-access-token:${GH_TOKEN:-}@github.com/$REPO.git
 SITE_URL=${PAGES_SITE_URL:-https://${REPO%%/*}.github.io/${REPO#*/}}
 : "${APT_SIGNING_KEY:?APT_SIGNING_KEY is not set}"
 HERE=$(cd "$(dirname "$0")" && pwd)
-compgen -G "$ART/*__*/*.deb" >/dev/null || { echo "no <package>__<dist>/*.deb in $ART" >&2; ls -laR "$ART" >&2; exit 1; }
+[ "${REPUBLISH:-}" = true ] || compgen -G "$ART/*__*/*.deb" >/dev/null || { echo "no <package>__<dist>/*.deb in $ART" >&2; ls -laR "$ART" >&2; exit 1; }
 
 export GNUPGHOME; GNUPGHOME=$(mktemp -d)
 WORK=$(mktemp -d); trap 'rm -rf "$WORK" "$GNUPGHOME"' EXIT
@@ -44,6 +46,7 @@ KEYID=$(gpg --batch --with-colons --list-secret-keys | awk -F: '/^fpr:/{print $1
 apply() {   # build the new site state in $SITE
 	local SITE=$1 d pkg dist f src comp prefix dest
 	for d in "$ART"/*__*/; do
+		[ -d "$d" ] || continue
 		d=${d%/}; pkg=${d##*/}; dist=${pkg##*__}; pkg=${pkg%__*}
 		src=$(awk '/^Source:/{print $2; exit}' "$d"/*.dsc 2>/dev/null || echo "$pkg")
 		case $src in lib?*) prefix=${src:0:4} ;; *) prefix=${src:0:1} ;; esac
@@ -57,7 +60,7 @@ apply() {   # build the new site state in $SITE
 			mkdir -p "$dest"; cp -f "$f" "$dest/"
 		done
 	done
-	python3 "$HERE/apt-retention.py" "$SITE/pool" "$KEEP"
+	python3 "$HERE/apt-retention.py" "$SITE/pool" "$KEEP" "$HERE/withdrawn"
 	for dist in "$SITE"/pool/*/; do
 		dist=${dist%/}; dist=${dist##*/}
 		index_dist "$SITE" "$dist"
