@@ -1,0 +1,57 @@
+Package: hp-sensor-dbgsym
+Architecture: arm64
+Version: 1.4.0-0~av1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 54
+Depends: hp-sensor (= 1.4.0-0~av1)
+Filename: pool/trixie/debug/h/honeypot-autoban/hp-sensor-dbgsym_1.4.0-0~av1_arm64.deb
+Size: 23892
+MD5sum: 2bd39a9f2904ff1702b4c7dcb63c230a
+SHA1: d0a4c2d87f8b04f6e0b3a9f389c01cfbf4cf333d
+SHA256: 34cfbc017972cb0b0f1a219c2c4656ffb76a29aa7e01fb286f8cdbb8f7e1e16d
+SHA512: 5be840a5bdd1950924344551d0a64cd8f8c2f98f63ec14ce21edb3a4c30e9d480c346a36b578b54e3954f9e057c48d89a4184ea7710424d8caa394058f8a4443
+Description: debug symbols for hp-sensor
+Build-Ids: 1c469d54646c99872bdf1ade2d2040130aebadc8
+
+Package: hp-sensor-dbgsym
+Architecture: arm64
+Version: 1.5.0-0~av1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 54
+Depends: hp-sensor (= 1.5.0-0~av1)
+Filename: pool/trixie/debug/h/honeypot-autoban/hp-sensor-dbgsym_1.5.0-0~av1_arm64.deb
+Size: 23884
+MD5sum: baa7022d4b0a3f2ec166ded147738d8a
+SHA1: 07cca64bcaac93e83f5b13224dcaea3ad7399740
+SHA256: c46ebe2af9c5fcd7d267d77f070579178f1882c875d74b10e776def64170b25f
+SHA512: 90fc99f4543ee61b6a31d4f35b57b407af399e8c486e6077663239aa16dbc03d791004808b625e16998b6aef34483145b470f2bc11ed865657e6c0f76c57f989
+Description: debug symbols for hp-sensor
+Build-Ids: 1c469d54646c99872bdf1ade2d2040130aebadc8
+
+Package: hp-sensor-dbgsym
+Architecture: arm64
+Version: 1.6.0-0~av1
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 54
+Depends: hp-sensor (= 1.6.0-0~av1)
+Filename: pool/trixie/debug/h/honeypot-autoban/hp-sensor-dbgsym_1.6.0-0~av1_arm64.deb
+Size: 23884
+MD5sum: 6f6a28edcdca1b52f2e30695f8ebd11e
+SHA1: 5bab5fb0fcf0428626ae6803f70dd07eb2504cbc
+SHA256: 7e9dcdea6fd67ae60ec28b43531ded60bf49bab225e9faaa459f96d6f40f468d
+SHA512: 583a71885b352160fbf73f7dbf55d563e7f0a83527717a1f0bd20d2b1a4d35a7d5a03b73212154e11ada33b357b6031913462f6fafef766da20cb4a37dfa1d97
+Description: debug symbols for hp-sensor
+Build-Ids: 1c469d54646c99872bdf1ade2d2040130aebadc8
+

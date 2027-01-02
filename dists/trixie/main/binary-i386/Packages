@@ -1,0 +1,385 @@
+Package: amtctl
+Architecture: i386
+Version: 0.1.1
+Priority: optional
+Section: admin
+Maintainer: ddimension <ddimension@users.noreply.github.com>
+Installed-Size: 6004
+Filename: pool/trixie/main/a/amtctl/amtctl_0.1.1_i386.deb
+Size: 1992660
+MD5sum: 239ce4b209176534e16e7572138abcbe
+SHA1: 71ffdf1ff68f3a3eece932db398e7c1c1ad27c04
+SHA256: 9271c05fc1710b7b936f75017f6d1017e096f552c6638d5b46603d5039435e36
+SHA512: e566525d53170d79dca02fd2a01d902e5e111a0c6be5f7b06d77304cd3ad09f1b2ff27e4e3def0c8b04ba07265a21e509e713f4f05d653b20fd43032bb6de6ce
+Homepage: https://github.com/ddimension/intel-amt
+Description: ipmitool-style command line client for Intel AMT
+ amtctl talks to Intel AMT locally through /dev/mei0 (AMTHI and WS-MAN over
+ LME, no LMS needed) or over the network (WS-MAN on 16992/16993): power and
+ boot control, Serial-over-LAN, IDE-R/USB-R, KVM proxy for VNC viewers,
+ network settings, event log, users and clock sync.
+ .
+ Static binary. The timer amt-time-sync.timer (keeps the AMT clock in sync
+ with the host) is installed but not enabled.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 265456
+MD5sum: 640d460e2848d1f4c5d8d071162ad49e
+SHA1: c9dd10da4ecbb15fe66f4dc5f710d9962c0926d3
+SHA256: c62ed337707488f8f0561ff102b08116a6753381ea1a866a79268f5d1ed16c1d
+SHA512: 0740bc30806cd522d234423b0770ce3ea192354a550428963d1964ad6a3f55bed3986675f67124075f72b6e816e94b75b456c65c839a12697eea30e23d547d6b
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 265492
+MD5sum: 910dd18eb0de94092b0113fe01e01cff
+SHA1: e368cb6a9b5ae38f5ecf6a88209c51355e591b8b
+SHA256: b115fd3cc9991e6eea24b6ae2d03943b8613f03830e525178926af828ca4b853
+SHA512: 7b571cc2c3b91b98920a755e9ff04192f1309e350302ffa3790c9377882985a0ea1eb2668ef7f6f77af63613c6e07e49511de3662d925743e6eaf88a98b445b1
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 576084
+MD5sum: d289b8c5bcb777f82d1ad2b6b6ec1eb8
+SHA1: 2e2e005e2d02413271b24e1ab585109d7ed882f7
+SHA256: abafca116437025c269712a2738971d51bb619f3e57263e7f8ca202383e38d51
+SHA512: 9eec17dd695ca8a4207b92e3d2932d2db3af8f1b183bfd0c30a1000b0b67dbd90e32814809b94f2cdb368b1a1e51b46eb925e249230e0e3bded1bbe644d3984e
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 576108
+MD5sum: e37f2d2d4a6c6b4a6250f3e6914477dc
+SHA1: 1ec2dfb054c1bbcc2615ed8b9f543aa78150d7e4
+SHA256: 2a69deab7c2fffde541d890e84c463daddb95f1dd46a693669efe7bd43a047d7
+SHA512: 8e9cab5f723ca36b91a258ff8224be1bef673ca16c050e451734634a0ef8df9beebd02be54cf2135e4b5d363ab60ba78da13f713afeca2d80e00767737ff8411
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 741800
+MD5sum: 2bf086aa48ba229f8ddc3db7f880142d
+SHA1: 8a338412f10b15b9465fc83f8d3b857ce8882c37
+SHA256: f8602ac60fd1b3cbdf5ec70c1d4fe9adf09228ac7e802b44edaf87221abced7f
+SHA512: 656343fa96912c0d8eee546aca71db0d97461a7d5d0c00a94585faff88b92bb4fbf63c35db13e29cde00be92bf8bd2ce8b253950a012df5855ef8d1d75c32cd8
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 741952
+MD5sum: ca8679f56b5517a53e23c0d2281ec12f
+SHA1: 3ebd1acb6fab7a0a67069e880908a9c04ad097c9
+SHA256: 887d1e52f0a55f10eece4e453ded2eee48fd0afe217e63473dcc923382c0f242
+SHA512: bb353e8e5b73059485aed6f51e79a6fac6a409d0c35c304c1e4bb68f52f7e82af7f1dfaf0517202e7451b3ce60e1cd4dddc2fdfe087e657862bfc25edf243c89
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: hp-band
+Architecture: all
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 58
+Depends: python3
+Filename: pool/trixie/main/h/honeypot-autoban/hp-band_1.4.0-0~av1_all.deb
+Size: 18072
+MD5sum: 946ae0000f98bfbf08a89eef2927c629
+SHA1: d43058e0b58657db30632d907bf386a7af38fe5a
+SHA256: 5ff46d4645354ac7b1f8f2f55f8d9165b0d57878d455d43ef070898018335769
+SHA512: 0cbd264707502adc4b1c48ed795fedffe0bbac27d06094e08d84db2aff1a60dd189d25aa9a6ea258a4ead1638d22f6b09bd6fbfeecdbe633136b14e6dd338f6f
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: central honeypot ban service
+ Takes the hits of honeypot sensors, keeps the ban list with an allowlist and
+ growing timeouts, and hands it out to enforcers. Exports Prometheus metrics.
+ .
+ The service is not enabled until you configure it in /etc/hp-band.conf.
+
+Package: hp-band
+Architecture: all
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 58
+Depends: python3
+Filename: pool/trixie/main/h/honeypot-autoban/hp-band_1.5.0-0~av1_all.deb
+Size: 18280
+MD5sum: a0f1bed27f26777cd71a2a793d7298bc
+SHA1: 8279e46689536c27a0c933a51c4d45a36d2abb24
+SHA256: d9eec2c8c377214fd833775adf8a49a086acc1ad48d6a6f885e68c4a26cee6e9
+SHA512: 754827c2e199cd3543d8e62e82c7b477a77b5ad177df5721ca289d5a13610456283795bcdbfe78cb695148bf56a3466dc2ce1a6793f3ef0adc5ded20cbe171b7
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: central honeypot ban service
+ Takes the hits of honeypot sensors, keeps the ban list with an allowlist and
+ growing timeouts, and hands it out to enforcers. Exports Prometheus metrics.
+ .
+ The service is not enabled until you configure it in /etc/hp-band.conf.
+
+Package: hp-band
+Architecture: all
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 58
+Depends: python3
+Filename: pool/trixie/main/h/honeypot-autoban/hp-band_1.6.0-0~av1_all.deb
+Size: 18500
+MD5sum: 8a64b35e09c22a7d97b2a3985a13b037
+SHA1: e4d7111573514f7656e22c5b0d06c2ef5d05ce8d
+SHA256: beb05a56fbd0e4928430070989f3d3144873e3829805f90e8eddb9486838b53c
+SHA512: 1050b03a8c5cdebaf3ef01dbb997ff0e803026be3386f09c917de446b3d34b6f99201acd6031dfe6fb78da9d17de4957f19fe1a8ec0e470ca557fff98b4546f7
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: central honeypot ban service
+ Takes the hits of honeypot sensors, keeps the ban list with an allowlist and
+ growing timeouts, and hands it out to enforcers. Exports Prometheus metrics.
+ .
+ The service is not enabled until you configure it in /etc/hp-band.conf.
+
+Package: hp-enforcer
+Architecture: all
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: nftables, curl
+Filename: pool/trixie/main/h/honeypot-autoban/hp-enforcer_1.4.0-0~av1_all.deb
+Size: 12108
+MD5sum: 0cbb91391911c9fac8ee9c0a545a600e
+SHA1: 1bc3559df2e456c7a2df2444656236a09c3a05fc
+SHA256: 4ab6308a31bfbc354f70fa3c3750b4de63335863789c8cc6d41a616d96458b2d
+SHA512: f9b525bffbb08300cd2298e4d3bb930a7b14ed74b86270edf48a7cbbded1937fa548f7d68d684ed310c626a33c9685b43d6ce8eb5717f45408c4e3eaf70414fe
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: apply a honeypot ban list to nftables
+ Follows the ban list of a central ban service (hp-band) and drops the listed
+ sources in an nftables table of its own, before connection tracking.
+ .
+ The service is not enabled until you configure it in /etc/hp-enforcer.conf.
+
+Package: hp-enforcer
+Architecture: all
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: nftables, curl
+Filename: pool/trixie/main/h/honeypot-autoban/hp-enforcer_1.5.0-0~av1_all.deb
+Size: 12284
+MD5sum: ca29348301db436bbd33eaacc7c1c97c
+SHA1: b03b07062c857bb009c3881512d1321ea577d2c0
+SHA256: dd8a5fc68e9eda5a9f2ff823a3a835aa1e4519fa1bca117ff34d88b506fa19c3
+SHA512: 7b877dbe79973c8958cce72257dc99b73034878011f40efe8c32652aab33941690c3fd8b889902e6c69bb51863b98e80d56b545115710c045010ab889629baaf
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: apply a honeypot ban list to nftables
+ Follows the ban list of a central ban service (hp-band) and drops the listed
+ sources in an nftables table of its own, before connection tracking.
+ .
+ The service is not enabled until you configure it in /etc/hp-enforcer.conf.
+
+Package: hp-enforcer
+Architecture: all
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: nftables, curl
+Filename: pool/trixie/main/h/honeypot-autoban/hp-enforcer_1.6.0-0~av1_all.deb
+Size: 12468
+MD5sum: 8990ca737f3d695a81ff099a2bc8e7bb
+SHA1: 262c10ba76535faa16671b85a74710af84e6005e
+SHA256: 7e573d40f2478948ba729b2e87cfc301a5267ba5147f1ada50f74f5cede932ad
+SHA512: 42105da7632528bb09e71213ddda4e5906235025d83eb2b5345fcf5df42ef521348b02419d5f969b4d612a98070eac98f8adeb1887557adbeb4adcbf8b72fcff
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: apply a honeypot ban list to nftables
+ Follows the ban list of a central ban service (hp-band) and drops the listed
+ sources in an nftables table of its own, before connection tracking.
+ .
+ The service is not enabled until you configure it in /etc/hp-enforcer.conf.
+
+Package: hp-rsyslog
+Architecture: all
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 32
+Depends: python3, rsyslog
+Recommends: bind9-dnsutils
+Filename: pool/trixie/main/h/honeypot-autoban/hp-rsyslog_1.4.0-0~av1_all.deb
+Size: 12512
+MD5sum: 0494d7c933723800ebc3b99689c0fedf
+SHA1: 261864581c2ce38824a443034a7713e5bf0ee21e
+SHA256: 9fa864e6aff3842f230cf4f949560a5da6eb755b81eb218cafe24e9fa57bac37
+SHA512: 69fdd30626686e6211406e482f0cf4500a6fad91beb12b8c5d9b9210dbcd102dd7073976b317a75767538139c9d17deb7e74cb5d8a3dfd5678c487471dc9a9e1
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: rsyslog plugin that reports attacks on services to a ban service
+ Reads the log lines of Traefik, Dovecot and Keycloak that rsyslog hands over and reports
+ requests for unknown web hosts and failed logins to a central ban service
+ (hp-band), which counts them and bans by its rules.
+ .
+ rsyslog does not use it until you add the example configuration.
+
+Package: hp-rsyslog
+Architecture: all
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: python3, rsyslog
+Recommends: bind9-dnsutils
+Filename: pool/trixie/main/h/honeypot-autoban/hp-rsyslog_1.5.0-0~av1_all.deb
+Size: 13104
+MD5sum: 308e0ed390a9fc12cfab36d7393ac738
+SHA1: 539594d168a6dcd384826fa982e4b0341031750e
+SHA256: f5a44f44fcc604ee7206c052f98ef43cc0524c6d5483af4a57efad7cb8726211
+SHA512: 4c5a8e6f6814176975a89e2a6845c013288695916bde84b1256ccc893e86adf099364d6eb95343852b154fae3ec6934f0e215b7a256661c6671ff31bc478e00d
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: rsyslog plugin that reports attacks on services to a ban service
+ Reads the log lines of Traefik, Dovecot, Keycloak and sshd that rsyslog hands over and reports
+ requests for unknown web hosts and failed logins to a central ban service
+ (hp-band), which counts them and bans by its rules.
+ .
+ rsyslog does not use it until you add the example configuration.
+
+Package: hp-rsyslog
+Architecture: all
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: python3, rsyslog
+Recommends: bind9-dnsutils
+Filename: pool/trixie/main/h/honeypot-autoban/hp-rsyslog_1.6.0-0~av1_all.deb
+Size: 13484
+MD5sum: 63febe69be4768bfd84f4779457ea937
+SHA1: 62e8b5f01d484ac7d9b44c5718bfcf1a6cc9f5bd
+SHA256: 4599ad26dca745d6eb26becd30037586d92a6013fb5f5401721a3b27317837a6
+SHA512: af19884e7b58df625a65f171a10b51818a2522fe08f5ca2aefbad2fa2dc6f9b19f861dc262052ae9b730c88ab75bff0bdc8121853b9c5a0619be9432b9a6e146
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: rsyslog plugin that reports attacks on services to a ban service
+ Reads the log lines of Traefik, Dovecot, Keycloak and sshd that rsyslog hands over and reports
+ requests for unknown web hosts and failed logins to a central ban service
+ (hp-band), which counts them and bans by its rules.
+ .
+ rsyslog does not use it until you add the example configuration.
+

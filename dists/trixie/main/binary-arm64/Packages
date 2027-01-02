@@ -1,0 +1,594 @@
+Package: amtctl
+Architecture: arm64
+Version: 0.1.1
+Priority: optional
+Section: admin
+Maintainer: ddimension <ddimension@users.noreply.github.com>
+Installed-Size: 5820
+Filename: pool/trixie/main/a/amtctl/amtctl_0.1.1_arm64.deb
+Size: 1788396
+MD5sum: 8ba3d8f9521ffe9a2efc968dcd5be993
+SHA1: 7b03e5b889bd3d07a54269a2a4b1552b99b7ead3
+SHA256: c39bfae67aaa721e7cff8f781fb350d1b759c5b995883e20e5225708105697cd
+SHA512: c9e1c82281fbb60c41ec28dd92306dfccb115e28806ef7f299c183d1cdffea9f2207ac3cea43baadf9fb0860dcccb8e6bd8a596390696be0886db99a7fab02bb
+Homepage: https://github.com/ddimension/intel-amt
+Description: ipmitool-style command line client for Intel AMT
+ amtctl talks to Intel AMT locally through /dev/mei0 (AMTHI and WS-MAN over
+ LME, no LMS needed) or over the network (WS-MAN on 16992/16993): power and
+ boot control, Serial-over-LAN, IDE-R/USB-R, KVM proxy for VNC viewers,
+ network settings, event log, users and clock sync.
+ .
+ Static binary. The timer amt-time-sync.timer (keeps the AMT clock in sync
+ with the host) is installed but not enabled.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 265456
+MD5sum: 640d460e2848d1f4c5d8d071162ad49e
+SHA1: c9dd10da4ecbb15fe66f4dc5f710d9962c0926d3
+SHA256: c62ed337707488f8f0561ff102b08116a6753381ea1a866a79268f5d1ed16c1d
+SHA512: 0740bc30806cd522d234423b0770ce3ea192354a550428963d1964ad6a3f55bed3986675f67124075f72b6e816e94b75b456c65c839a12697eea30e23d547d6b
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-config
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Priority: optional
+Section: comm
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1779
+Recommends: asterisk
+Conflicts: asterisk-config-custom
+Replaces: asterisk-config-custom
+Filename: pool/trixie/main/a/asterisk/asterisk-config_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 265492
+MD5sum: 910dd18eb0de94092b0113fe01e01cff
+SHA1: e368cb6a9b5ae38f5ecf6a88209c51355e591b8b
+SHA256: b115fd3cc9991e6eea24b6ae2d03943b8613f03830e525178926af828ca4b853
+SHA512: 7b571cc2c3b91b98920a755e9ff04192f1309e350302ffa3790c9377882985a0ea1eb2668ef7f6f77af63613c6e07e49511de3662d925743e6eaf88a98b445b1
+Homepage: https://www.asterisk.org/
+Description: Configuration files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the default configuration files of Asterisk.
+ .
+ With program asterisk-config-custom in the asterisk package,
+ you can create an asterisk-config replacement package.
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 576084
+MD5sum: d289b8c5bcb777f82d1ad2b6b6ec1eb8
+SHA1: 2e2e005e2d02413271b24e1ab585109d7ed882f7
+SHA256: abafca116437025c269712a2738971d51bb619f3e57263e7f8ca202383e38d51
+SHA512: 9eec17dd695ca8a4207b92e3d2932d2db3af8f1b183bfd0c30a1000b0b67dbd90e32814809b94f2cdb368b1a1e51b46eb925e249230e0e3bded1bbe644d3984e
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-dev
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: devel
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 3253
+Provides: dh-sequence-asterisk
+Depends: debhelper, perl:any
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-dev_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 576108
+MD5sum: e37f2d2d4a6c6b4a6250f3e6914477dc
+SHA1: 1ec2dfb054c1bbcc2615ed8b9f543aa78150d7e4
+SHA256: 2a69deab7c2fffde541d890e84c463daddb95f1dd46a693669efe7bd43a047d7
+SHA512: 8e9cab5f723ca36b91a258ff8224be1bef673ca16c050e451734634a0ef8df9beebd02be54cf2135e4b5d363ab60ba78da13f713afeca2d80e00767737ff8411
+Homepage: https://www.asterisk.org/
+Description: Development files for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the include files
+ used if you wish to compile a package
+ which requires Asterisk's source file headers.
+Commands: dh_asterisk
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av1
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av1_all.deb
+Size: 741800
+MD5sum: 2bf086aa48ba229f8ddc3db7f880142d
+SHA1: 8a338412f10b15b9465fc83f8d3b857ce8882c37
+SHA256: f8602ac60fd1b3cbdf5ec70c1d4fe9adf09228ac7e802b44edaf87221abced7f
+SHA512: 656343fa96912c0d8eee546aca71db0d97461a7d5d0c00a94585faff88b92bb4fbf63c35db13e29cde00be92bf8bd2ce8b253950a012df5855ef8d1d75c32cd8
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: asterisk-doc
+Architecture: all
+Version: 1:22.12.0+dfsg+~cs6.17.60671434-0~av2
+Multi-Arch: foreign
+Priority: optional
+Section: doc
+Source: asterisk
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Original-Maintainer: Debian VoIP Team <pkg-voip-maintainers@lists.alioth.debian.org>
+Installed-Size: 1129
+Recommends: asterisk
+Filename: pool/trixie/main/a/asterisk/asterisk-doc_22.12.0+dfsg+~cs6.17.60671434-0~av2_all.deb
+Size: 741952
+MD5sum: ca8679f56b5517a53e23c0d2281ec12f
+SHA1: 3ebd1acb6fab7a0a67069e880908a9c04ad097c9
+SHA256: 887d1e52f0a55f10eece4e453ded2eee48fd0afe217e63473dcc923382c0f242
+SHA512: bb353e8e5b73059485aed6f51e79a6fac6a409d0c35c304c1e4bb68f52f7e82af7f1dfaf0517202e7451b3ce60e1cd4dddc2fdfe087e657862bfc25edf243c89
+Homepage: https://www.asterisk.org/
+Description: Source code documentation for Asterisk
+ Asterisk is an Open Source PBX and telephony toolkit.
+ .
+ This package contains the documentation
+ for configuring an Asterisk system.
+
+Package: hp-band
+Architecture: all
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 58
+Depends: python3
+Filename: pool/trixie/main/h/honeypot-autoban/hp-band_1.4.0-0~av1_all.deb
+Size: 18072
+MD5sum: 946ae0000f98bfbf08a89eef2927c629
+SHA1: d43058e0b58657db30632d907bf386a7af38fe5a
+SHA256: 5ff46d4645354ac7b1f8f2f55f8d9165b0d57878d455d43ef070898018335769
+SHA512: 0cbd264707502adc4b1c48ed795fedffe0bbac27d06094e08d84db2aff1a60dd189d25aa9a6ea258a4ead1638d22f6b09bd6fbfeecdbe633136b14e6dd338f6f
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: central honeypot ban service
+ Takes the hits of honeypot sensors, keeps the ban list with an allowlist and
+ growing timeouts, and hands it out to enforcers. Exports Prometheus metrics.
+ .
+ The service is not enabled until you configure it in /etc/hp-band.conf.
+
+Package: hp-band
+Architecture: all
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 58
+Depends: python3
+Filename: pool/trixie/main/h/honeypot-autoban/hp-band_1.5.0-0~av1_all.deb
+Size: 18280
+MD5sum: a0f1bed27f26777cd71a2a793d7298bc
+SHA1: 8279e46689536c27a0c933a51c4d45a36d2abb24
+SHA256: d9eec2c8c377214fd833775adf8a49a086acc1ad48d6a6f885e68c4a26cee6e9
+SHA512: 754827c2e199cd3543d8e62e82c7b477a77b5ad177df5721ca289d5a13610456283795bcdbfe78cb695148bf56a3466dc2ce1a6793f3ef0adc5ded20cbe171b7
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: central honeypot ban service
+ Takes the hits of honeypot sensors, keeps the ban list with an allowlist and
+ growing timeouts, and hands it out to enforcers. Exports Prometheus metrics.
+ .
+ The service is not enabled until you configure it in /etc/hp-band.conf.
+
+Package: hp-band
+Architecture: all
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 58
+Depends: python3
+Filename: pool/trixie/main/h/honeypot-autoban/hp-band_1.6.0-0~av1_all.deb
+Size: 18500
+MD5sum: 8a64b35e09c22a7d97b2a3985a13b037
+SHA1: e4d7111573514f7656e22c5b0d06c2ef5d05ce8d
+SHA256: beb05a56fbd0e4928430070989f3d3144873e3829805f90e8eddb9486838b53c
+SHA512: 1050b03a8c5cdebaf3ef01dbb997ff0e803026be3386f09c917de446b3d34b6f99201acd6031dfe6fb78da9d17de4957f19fe1a8ec0e470ca557fff98b4546f7
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: central honeypot ban service
+ Takes the hits of honeypot sensors, keeps the ban list with an allowlist and
+ growing timeouts, and hands it out to enforcers. Exports Prometheus metrics.
+ .
+ The service is not enabled until you configure it in /etc/hp-band.conf.
+
+Package: hp-enforcer
+Architecture: all
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: nftables, curl
+Filename: pool/trixie/main/h/honeypot-autoban/hp-enforcer_1.4.0-0~av1_all.deb
+Size: 12108
+MD5sum: 0cbb91391911c9fac8ee9c0a545a600e
+SHA1: 1bc3559df2e456c7a2df2444656236a09c3a05fc
+SHA256: 4ab6308a31bfbc354f70fa3c3750b4de63335863789c8cc6d41a616d96458b2d
+SHA512: f9b525bffbb08300cd2298e4d3bb930a7b14ed74b86270edf48a7cbbded1937fa548f7d68d684ed310c626a33c9685b43d6ce8eb5717f45408c4e3eaf70414fe
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: apply a honeypot ban list to nftables
+ Follows the ban list of a central ban service (hp-band) and drops the listed
+ sources in an nftables table of its own, before connection tracking.
+ .
+ The service is not enabled until you configure it in /etc/hp-enforcer.conf.
+
+Package: hp-enforcer
+Architecture: all
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: nftables, curl
+Filename: pool/trixie/main/h/honeypot-autoban/hp-enforcer_1.5.0-0~av1_all.deb
+Size: 12284
+MD5sum: ca29348301db436bbd33eaacc7c1c97c
+SHA1: b03b07062c857bb009c3881512d1321ea577d2c0
+SHA256: dd8a5fc68e9eda5a9f2ff823a3a835aa1e4519fa1bca117ff34d88b506fa19c3
+SHA512: 7b877dbe79973c8958cce72257dc99b73034878011f40efe8c32652aab33941690c3fd8b889902e6c69bb51863b98e80d56b545115710c045010ab889629baaf
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: apply a honeypot ban list to nftables
+ Follows the ban list of a central ban service (hp-band) and drops the listed
+ sources in an nftables table of its own, before connection tracking.
+ .
+ The service is not enabled until you configure it in /etc/hp-enforcer.conf.
+
+Package: hp-enforcer
+Architecture: all
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: nftables, curl
+Filename: pool/trixie/main/h/honeypot-autoban/hp-enforcer_1.6.0-0~av1_all.deb
+Size: 12468
+MD5sum: 8990ca737f3d695a81ff099a2bc8e7bb
+SHA1: 262c10ba76535faa16671b85a74710af84e6005e
+SHA256: 7e573d40f2478948ba729b2e87cfc301a5267ba5147f1ada50f74f5cede932ad
+SHA512: 42105da7632528bb09e71213ddda4e5906235025d83eb2b5345fcf5df42ef521348b02419d5f969b4d612a98070eac98f8adeb1887557adbeb4adcbf8b72fcff
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: apply a honeypot ban list to nftables
+ Follows the ban list of a central ban service (hp-band) and drops the listed
+ sources in an nftables table of its own, before connection tracking.
+ .
+ The service is not enabled until you configure it in /etc/hp-enforcer.conf.
+
+Package: hp-rsyslog
+Architecture: all
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 32
+Depends: python3, rsyslog
+Recommends: bind9-dnsutils
+Filename: pool/trixie/main/h/honeypot-autoban/hp-rsyslog_1.4.0-0~av1_all.deb
+Size: 12512
+MD5sum: 0494d7c933723800ebc3b99689c0fedf
+SHA1: 261864581c2ce38824a443034a7713e5bf0ee21e
+SHA256: 9fa864e6aff3842f230cf4f949560a5da6eb755b81eb218cafe24e9fa57bac37
+SHA512: 69fdd30626686e6211406e482f0cf4500a6fad91beb12b8c5d9b9210dbcd102dd7073976b317a75767538139c9d17deb7e74cb5d8a3dfd5678c487471dc9a9e1
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: rsyslog plugin that reports attacks on services to a ban service
+ Reads the log lines of Traefik, Dovecot and Keycloak that rsyslog hands over and reports
+ requests for unknown web hosts and failed logins to a central ban service
+ (hp-band), which counts them and bans by its rules.
+ .
+ rsyslog does not use it until you add the example configuration.
+
+Package: hp-rsyslog
+Architecture: all
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: python3, rsyslog
+Recommends: bind9-dnsutils
+Filename: pool/trixie/main/h/honeypot-autoban/hp-rsyslog_1.5.0-0~av1_all.deb
+Size: 13104
+MD5sum: 308e0ed390a9fc12cfab36d7393ac738
+SHA1: 539594d168a6dcd384826fa982e4b0341031750e
+SHA256: f5a44f44fcc604ee7206c052f98ef43cc0524c6d5483af4a57efad7cb8726211
+SHA512: 4c5a8e6f6814176975a89e2a6845c013288695916bde84b1256ccc893e86adf099364d6eb95343852b154fae3ec6934f0e215b7a256661c6671ff31bc478e00d
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: rsyslog plugin that reports attacks on services to a ban service
+ Reads the log lines of Traefik, Dovecot, Keycloak and sshd that rsyslog hands over and reports
+ requests for unknown web hosts and failed logins to a central ban service
+ (hp-band), which counts them and bans by its rules.
+ .
+ rsyslog does not use it until you add the example configuration.
+
+Package: hp-rsyslog
+Architecture: all
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 34
+Depends: python3, rsyslog
+Recommends: bind9-dnsutils
+Filename: pool/trixie/main/h/honeypot-autoban/hp-rsyslog_1.6.0-0~av1_all.deb
+Size: 13484
+MD5sum: 63febe69be4768bfd84f4779457ea937
+SHA1: 62e8b5f01d484ac7d9b44c5718bfcf1a6cc9f5bd
+SHA256: 4599ad26dca745d6eb26becd30037586d92a6013fb5f5401721a3b27317837a6
+SHA512: af19884e7b58df625a65f171a10b51818a2522fe08f5ca2aefbad2fa2dc6f9b19f861dc262052ae9b730c88ab75bff0bdc8121853b9c5a0619be9432b9a6e146
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: rsyslog plugin that reports attacks on services to a ban service
+ Reads the log lines of Traefik, Dovecot, Keycloak and sshd that rsyslog hands over and reports
+ requests for unknown web hosts and failed logins to a central ban service
+ (hp-band), which counts them and bans by its rules.
+ .
+ rsyslog does not use it until you add the example configuration.
+
+Package: hp-sensor
+Architecture: arm64
+Version: 1.4.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 99
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.66.0), iproute2
+Recommends: ca-certificates
+Filename: pool/trixie/main/h/honeypot-autoban/hp-sensor_1.4.0-0~av1_arm64.deb
+Size: 16636
+MD5sum: ea656c49de5fd2fa235e9b911402cc27
+SHA1: 530627d8b5b1376c81f722a18d82f48de8dccc76
+SHA256: 852e956d7c56a3ffa02d4e0002a787f30c0a321be294893c5f74e2b6d9078a9d
+SHA512: 422b20b21fbdd83aae36983204bde81f6b6e998e73fcf462a22a7d0d567de1cbe0a5a972c86999c154604b798083b517b3f0d73a561cb4bcecd3bfd8eb993089
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: honeypot sensor with decoy TCP ports
+ Listens on decoy TCP ports, closes every connection at once and reports its
+ source address to a central ban service (hp-band).
+ .
+ The service is not enabled until you configure it in /etc/hp-sensor.conf.
+
+Package: hp-sensor
+Architecture: arm64
+Version: 1.5.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 99
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.66.0), iproute2
+Recommends: ca-certificates
+Filename: pool/trixie/main/h/honeypot-autoban/hp-sensor_1.5.0-0~av1_arm64.deb
+Size: 16824
+MD5sum: b2822871f8938bc5df28d64f86cb9345
+SHA1: 338a724a802388aca5dc2af85ef0f87c299d5c34
+SHA256: 06043c215e1efd0fb254a42e6b17b8526317e0a8e7ff4b2b8911796ad6904890
+SHA512: 860c97aa87f63830aa53dc2501afd80c81d2b9fde6c6c5d9246c5350ed609a653ea66b0fcecec5f6e37d8d5b36c6cff50aefa9b4fdd6fadd738759137fc5a32a
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: honeypot sensor with decoy TCP ports
+ Listens on decoy TCP ports, closes every connection at once and reports its
+ source address to a central ban service (hp-band).
+ .
+ The service is not enabled until you configure it in /etc/hp-sensor.conf.
+
+Package: hp-sensor
+Architecture: arm64
+Version: 1.6.0-0~av1
+Priority: optional
+Section: net
+Source: honeypot-autoban
+Maintainer: Andre Valentin <avalentin@marcant.net>
+Installed-Size: 99
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.66.0), iproute2
+Recommends: ca-certificates
+Filename: pool/trixie/main/h/honeypot-autoban/hp-sensor_1.6.0-0~av1_arm64.deb
+Size: 17008
+MD5sum: b598492b7788c909ac5efcee588a988d
+SHA1: 7c8f79b9bda8db7a8dc267f78d50a1123b3b5006
+SHA256: 32278f9b7849cebb99d7dc49076efd6b03cb7d5a95cdb86a1bf20eccc1490a30
+SHA512: 165e17b5a6716ab8ca3e3b6a9dc5a985b3ff2137f2abd335fd18041fc583e152d2c01e28d32449f96b893c4326d9f6312e2e3c9de229c462ff69f13cf786304e
+Homepage: https://github.com/ddimension/honeypot-autoban
+Description: honeypot sensor with decoy TCP ports
+ Listens on decoy TCP ports, closes every connection at once and reports its
+ source address to a central ban service (hp-band).
+ .
+ The service is not enabled until you configure it in /etc/hp-sensor.conf.
+
+Package: sesa-gui
+Architecture: arm64
+Version: 0.4.7
+Priority: optional
+Maintainer: sesa
+Installed-Size: 13763
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sesa
+Filename: pool/trixie/main/s/sesa/sesa-gui_0.4.7_arm64.deb
+Size: 5431946
+MD5sum: 6de26dc3a7b8c94fb6a83d6e676166d1
+SHA1: 41374e8fbaaca8abfa2d13d03f4c94efb5061b13
+SHA256: f2e931f207f3099260ce3a9df2ecf99b99de6069db554e71b8263a2f3c14b466
+SHA512: 47e237980991a6f1a445f70115534956356bb2c4b41bdb5ed21160116363fb3dda174806e0529056eeeaec9bfc0e70c26b1f8c930fefa2cc3462f11283b75d13
+Description: Approval-based access for AI agents to Vaultwarden items
+ sesa-gui is the desktop front end of sesa: tray icon, approval window and dashboard for the sesad daemon. Requires the sesa and sesad binaries (package sesa).
+
+Package: sesa-gui
+Architecture: arm64
+Version: 0.5.0
+Priority: optional
+Maintainer: sesa
+Installed-Size: 13827
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Recommends: sesa
+Filename: pool/trixie/main/s/sesa/sesa-gui_0.5.0_arm64.deb
+Size: 5456958
+MD5sum: a03398a2f62d5c263a7208ce05e120cb
+SHA1: 8e90b493552ba28282ef2a83c7293b1774f4806a
+SHA256: 3de46e51b7e51ff47bada27274c02412e7cf1cb543e467dda5f0c9557e13d7c6
+SHA512: ef9b8c75657eae4b3ce734b25d2cc92a020bfb08c92693761602b4bad002ab461cf908cde41a61ff40de908bcfe605db98e3a43f9b78281cbe3798f4103b92d0
+Description: Approval-based access for AI agents to Vaultwarden items
+ sesa-gui is the desktop front end of sesa: tray icon, approval window and dashboard for the sesad daemon. Requires the sesa and sesad binaries (package sesa).
+
+Package: sesa
+Architecture: arm64
+Version: 0.4.7
+Priority: optional
+Section: utils
+Maintainer: sesa project <sesa@users.noreply.github.com>
+Installed-Size: 59420
+Recommends: polkitd
+Suggests: sesa-gui
+Filename: pool/trixie/main/s/sesa/sesa_0.4.7_arm64.deb
+Size: 15520704
+MD5sum: 89a91e41d551d392c40bc346a6392bfd
+SHA1: 6299447eb9758c972c0ceb49f22c4c0eafb8bf82
+SHA256: 92331e3eadcebe086aee9d62f1052ed19dee60b36af6f74e43b87eafef7cc9e7
+SHA512: ed1583fe934e3c02a30809f2e28f72ba371d5677fb016778e3b2128b7a3d71834d92718f25695608f898dced2143687ccb21ff52a2646b8cf1c1495ce80325a5
+Homepage: https://github.com/ddimension/sesa
+Description: approval-based secret access for AI agents (CLI and daemon)
+ sesa gives AI agents access to individual Vaultwarden items and fields
+ only after the user approved each access, similar to ssh-agent.
+ .
+ This package installs the command line client sesa, the daemon sesad
+ (statically linked, no dependencies), the credential helpers for docker
+ and git, the polkit policy for quick unlock and a systemd user unit
+ (not enabled). The desktop front end is the separate package sesa-gui;
+ it needs sesa-gui and sesad in the same directory (/usr/bin).
+
+Package: sesa
+Architecture: arm64
+Version: 0.5.0
+Priority: optional
+Section: utils
+Maintainer: sesa project <sesa@users.noreply.github.com>
+Installed-Size: 59997
+Recommends: polkitd
+Suggests: sesa-gui
+Filename: pool/trixie/main/s/sesa/sesa_0.5.0_arm64.deb
+Size: 15621756
+MD5sum: d9cf627c4abbc9318e6dab9fc0ddd2e9
+SHA1: fc2eeb4b845b82775a32571a347e2fa6ff3269bb
+SHA256: d7f4aab28bebec7cf40dd6ae1c5738bde393375a9f91f9578ca4d7cae45c7cfb
+SHA512: bdd7eb6cb3f792aede4061dacb580968ffe57ee9857f8d688c4a7b80f12189ca4b4d90a7d641c4083169d462835fee25b4e17bfd868e0d595a6ee35ac9439713
+Homepage: https://github.com/ddimension/sesa
+Description: approval-based secret access for AI agents (CLI and daemon)
+ sesa gives AI agents access to individual Vaultwarden items and fields
+ only after the user approved each access, similar to ssh-agent.
+ .
+ This package installs the command line client sesa, the daemon sesad
+ (statically linked, no dependencies), the credential helpers for docker
+ and git, the polkit policy for quick unlock and a systemd user unit
+ (not enabled). The desktop front end is the separate package sesa-gui;
+ it needs sesa-gui and sesad in the same directory (/usr/bin).
+
+Package: snapclient
+Architecture: arm64
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Priority: optional
+Section: sound
+Source: snapcast
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Installed-Size: 1787
+Depends: libasound2t64 (>= 1.0.18), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libsoxr0 (>= 0.1.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libvorbis0a (>= 1.1.2), adduser
+Recommends: avahi-daemon
+Filename: pool/trixie/main/s/snapcast/snapclient_0.35.0+git20261219171226.83d8da45-0~av1_arm64.deb
+Size: 538776
+MD5sum: 3b33d2e47620ab02697e286eed5d8409
+SHA1: a2d16ecbd54df20082a9c42355c4cd3ced500d02
+SHA256: a6680425474a72add85dc8529917b0deaa99a97bd5587ae04ae9b5547b3684d0
+SHA512: 76f4e7cbc0638c9f05e2f2057809390bfd009bad245b5155b597e375943383097ea6f715a80efb4cb492b22b61516f46ae8691f6477885150f51d34e8f9e9720
+Homepage: https://github.com/snapcast/snapcast
+Description: Snapcast client
+ Snapcast is a multiroom client-server audio player, where all clients are
+ time synchronized with the server to play perfectly synced audio. It's not a
+ standalone player, but an extension that turns your existing audio player into
+ a Sonos-like multiroom solution.
+ .
+ This package contains the client which connects to the server and plays the
+ audio.
+
+Package: snapserver
+Architecture: arm64
+Version: 0.35.0+git20261219171226.83d8da45-0~av1
+Priority: optional
+Section: sound
+Source: snapcast
+Maintainer: André Valentin <a.valentin@ddimension.net>
+Installed-Size: 5970
+Depends: libasound2t64 (>= 1.0.18), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libexpat1 (>= 2.0.1), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), libsoxr0 (>= 0.1.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), adduser
+Recommends: avahi-daemon
+Filename: pool/trixie/main/s/snapcast/snapserver_0.35.0+git20261219171226.83d8da45-0~av1_arm64.deb
+Size: 1489612
+MD5sum: 6088ca4bcd9da0881eb772b09eb638f3
+SHA1: ecd1c8b8552ae77c95b812048ff5b2c9b8c9e98d
+SHA256: 5d79417d611fa169185aa5502b35d1d707769b8f563480953e005376db5f2ba2
+SHA512: 6cb69b8e05f7d21f0cafedca01ef3f4010701f62fc9af6d3aa2d8591edbe7c28fecac27ad3d2aeb0987502840abb571cc68160a6315deef66f5a780ce2d19966
+Homepage: https://github.com/snapcast/snapcast
+Description: Snapcast server
+ Snapcast is a multiroom client-server audio player, where all clients are
+ time synchronized with the server to play perfectly synced audio. It's not a
+ standalone player, but an extension that turns your existing audio player into
+ a Sonos-like multiroom solution.
+ .
+ The server's audio input is a named pipe `/tmp/snapfifo`. All data that is fed
+ into this file will be send to the connected clients. One of the most generic
+ ways to use Snapcast is in conjunction with the music player daemon or Mopidy,
+ which can be configured to use a named pipe as audio output.
+
